@@ -11,7 +11,7 @@ REPO = "/tmp/defect-collect"
 PREFIXES = ("DZ", "POD", "DS26")
 FEIGE_BASE = "https://feige.inflation.com.cn/admin_api/v1"
 FEIGE_TOKEN = "Bearer bG9naW5fdG9rZW46aW5mbGF0aW9uX2JyYW5kX2NvOjE4NDkyMTg3MjA3NTI6Nzg4OQ"
-API_DELAY = 1.5# seconds between API calls to avoid rate limit
+API_DELAY = 3  # seconds between API calls to avoid rate limit
 
 def jst_sign(params, app_secret):
     sorted_keys = sorted(params.keys())
@@ -21,7 +21,7 @@ def jst_sign(params, app_secret):
             sign_str += k + str(params[k])
     return hashlib.md5(sign_str.encode('utf-8')).hexdigest()
 
-def jst_call(api_path, biz_params, retries=5):
+def jst_call(api_path, biz_params, retries=10):
     last_err = None
     for attempt in range(retries):
         ts = str(int(time.time()))
@@ -38,7 +38,7 @@ def jst_call(api_path, biz_params, retries=5):
             last_err = str(e)
             continue
         if j.get('code') == 200:  # rate limit
-            wait = 10 * (attempt + 1)
+            wait = 15 + 10 * attempt
             print(f"  Rate limited! Waiting {wait}s... (attempt {attempt+1}/{retries})", flush=True)
             time.sleep(wait)
             continue
@@ -64,6 +64,7 @@ for seg in range(26):
         r = jst_call('/open/inventory/query', {
             'modified_begin': seg_start.strftime('%Y-%m-%d %H:%M:%S'),
             'modified_end': seg_end.strftime('%Y-%m-%d %H:%M:%S'),
+            'vc_name': '定制',
             'page_index': page, 'page_size': 50,
         })
         if r.get('code') != 0:
@@ -73,9 +74,6 @@ for seg in range(26):
         if not invs:
             break
         for inv in invs:
-            i_id = inv.get('i_id') or ''
-            if not any(i_id.startswith(p) for p in PREFIXES):
-                continue
             sku_id = inv.get('sku_id', '')
             qty = inv.get('qty', 0)
             if qty <= 0 and sku_id not in all_invs:
@@ -122,43 +120,39 @@ if os.path.exists(cache_path):
 i_ids_need = [iid for iid in styles_map if iid not in sku_cache]
 print(f"  Need to query: {len(i_ids_need)} styles (cached: {len(sku_cache)})", flush=True)
 
-for idx, iid in enumerate(i_ids_need):
-    page = 1
-    while page <= 5:
-        r = jst_call('/open/sku/query', {'i_id': iid, 'page_index': page, 'page_size': 50})
-        if r.get('code') != 0:
-            print(f"  sku/query err for {iid}: {r.get('msg','')[:60]}", flush=True)
-            break
-        datas = r['data'].get('datas', [])
-        if not datas:
-            break
-        for d in datas:
+# Batch query using sku_ids (pick first sku from each style)
+iid_to_sample_sku = {}
+for iid in i_ids_need:
+    if styles_map[iid]:
+        iid_to_sample_sku[iid] = styles_map[iid][0].get('sku_id', '')
+
+sample_skus = list(iid_to_sample_sku.values())
+batch_size = 30
+for i in range(0, len(sample_skus), batch_size):
+    batch = sample_skus[i:i+batch_size]
+    r = jst_call('/open/sku/query', {'sku_ids': ','.join(batch), 'page_index': 1, 'page_size': 50})
+    if r.get('code') == 0:
+        for d in r.get('data', {}).get('datas', []):
             item_iid = d.get('i_id', '')
-            if item_iid == iid and item_iid not in sku_cache:
+            if item_iid and item_iid not in sku_cache:
                 sku_cache[item_iid] = {
                     'pic': d.get('pic', ''),
                     'name': d.get('name', ''),
                     'created': d.get('created', ''),
                     'labels': d.get('labels', ''),
                 }
-            for sk in d.get('skus', []):
-                sid = sk.get('sku_id', '')
-                if sid in all_invs:
-                    pv = sk.get('properties_value', '')
-                    if pv:
-                        parts = pv.split(';')
-                        all_invs[sid]['_color'] = parts[0] if parts else ''
-                        all_invs[sid]['_size'] = parts[1] if len(parts) > 1 else ''
-        if not r['data'].get('has_next', False):
-            break
-        page += 1
-        time.sleep(API_DELAY)
-    time.sleep(API_DELAY)
-    if (idx + 1) % 20 == 0:
-        print(f"  Queried {idx+1}/{len(i_ids_need)} styles", flush=True)
-        # Save intermediate cache
+            sid = d.get('sku_id', '')
+            if sid in all_invs:
+                pv = d.get('properties_value', '')
+                if pv:
+                    parts = pv.split(';')
+                    all_invs[sid]['_color'] = parts[0] if parts else ''
+                    all_invs[sid]['_size'] = parts[1] if len(parts) > 1 else ''
+    if (i // batch_size) % 20 == 0 and i > 0:
+        print(f"  Batch {i}/{len(sample_skus)}", flush=True)
         with open(cache_path, 'w') as f:
             json.dump(sku_cache, f, ensure_ascii=False, indent=2)
+    time.sleep(API_DELAY)
 
 with open(cache_path, 'w') as f:
     json.dump(sku_cache, f, ensure_ascii=False, indent=2)
@@ -227,6 +221,41 @@ while page <= max_pages:
 print(f"  飞鸽 orders: +{feige_new} new, total {len(feige_map)} entries", flush=True)
 with open(feige_path, 'w') as f:
     json.dump(feige_map, f, ensure_ascii=False, indent=2)
+
+# ═══════════════════════════════════════════
+# Step 4b: Fetch latest inbound date from JST
+# ═══════════════════════════════════════════
+print("\nStep 4b: Fetching latest inbound dates", flush=True)
+io_date_map = {}  # i_id → latest inbound date
+for seg in range(13):  # 90 days
+    seg_end = now - timedelta(days=7 * seg)
+    seg_start = seg_end - timedelta(days=7)
+    page = 1
+    while page <= 200:
+        r = jst_call('/open/other/inout/query', {
+            'start_time': seg_start.strftime('%Y-%m-%d %H:%M:%S'),
+            'end_time': seg_end.strftime('%Y-%m-%d %H:%M:%S'),
+            'type': 'in',
+            'page_index': page, 'page_size': 50,
+        })
+        if r.get('code') != 0:
+            break
+        datas = r['data'].get('datas', [])
+        if not datas:
+            break
+        for rec in datas:
+            for it in rec.get('items', []):
+                i_id = it.get('i_id', '')
+                if i_id in styles_map:
+                    io_time = rec.get('io_date', '') or rec.get('created', '') or ''
+                    if io_time and (not io_date_map.get(i_id) or io_time > io_date_map[i_id]):
+                        io_date_map[i_id] = io_time
+        if not r['data'].get('has_next', False):
+            break
+        page += 1
+        time.sleep(API_DELAY)
+    time.sleep(API_DELAY)
+print(f"  Found inbound dates for {len(io_date_map)} styles", flush=True)
 
 # ═══════════════════════════════════════════
 # Step 5: Assemble custom_inventory.json
@@ -326,7 +355,7 @@ for i_id in sorted(styles_map.keys()):
         'labels': cache_info.get('labels', ''),
         'pic': cache_info.get('pic') or None,
         'salesperson': salesperson,
-        'io_date': '',
+        'io_date': io_date_map.get(i_id, ''),
         'created': created,
         'warehouse': list(wh_set) if wh_set else [''],
         'age_days': age_days,
@@ -359,4 +388,13 @@ print(f"  Total qty: {total_qty}", flush=True)
 print(f"  Total lock: {total_lock}", flush=True)
 print(f"  With salesperson: {sum(1 for s in styles if s['salesperson'])}", flush=True)
 print(f"  With pic: {sum(1 for s in styles if s.get('pic'))}", flush=True)
+print(f"  With io_date: {sum(1 for s in styles if s.get('io_date'))}", flush=True)
 print(f"{'='*60}", flush=True)
+
+# Auto git push
+import subprocess
+os.chdir(REPO)
+subprocess.run(['git', 'add', '-A'], check=True)
+subprocess.run(['git', 'commit', '-m', f'update custom inventory: {len(styles)} styles, {total_skus} SKUs, vc_name=定制'], check=True)
+subprocess.run(['git', 'push', 'origin', 'main'], check=True)
+print("✅ Pushed to GitHub", flush=True)
