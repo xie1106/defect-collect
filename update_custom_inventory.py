@@ -64,7 +64,6 @@ for seg in range(26):
         r = jst_call('/open/inventory/query', {
             'modified_begin': seg_start.strftime('%Y-%m-%d %H:%M:%S'),
             'modified_end': seg_end.strftime('%Y-%m-%d %H:%M:%S'),
-            'vc_name': '定制',
             'page_index': page, 'page_size': 50,
         })
         if r.get('code') != 0:
@@ -96,6 +95,61 @@ for seg in range(26):
     time.sleep(API_DELAY)
 
 print(f"\nTotal custom SKUs from inventory: {len(all_invs)}", flush=True)
+
+# ═══════════════════════════════════════════
+# Step 1b: Filter by vc_name='定制' (batch sku/query)
+# ═══════════════════════════════════════════
+print("\nStep 1b: Filtering by vc_name='定制'", flush=True)
+
+vc_cache_path = os.path.join(REPO, 'custom_vc_cache.json')
+vc_cache = {}
+if os.path.exists(vc_cache_path):
+    vc_cache = json.load(open(vc_cache_path))
+print(f"  vc_name cache: {len(vc_cache)} i_ids", flush=True)
+
+# Collect unique i_ids needing lookup
+all_iids = set(inv.get('i_id', '') for inv in all_invs.values() if inv.get('i_id'))
+need_lookup = [iid for iid in all_iids if iid not in vc_cache]
+print(f"  Unique i_ids: {len(all_iids)}, need lookup: {len(need_lookup)}", flush=True)
+
+# Pick one sku per unknown i_id
+iid_to_sku_lookup = {}
+for sid, inv in all_invs.items():
+    iid = inv.get('i_id', '')
+    if iid in need_lookup and iid not in iid_to_sku_lookup:
+        iid_to_sku_lookup[iid] = sid
+
+lookup_skus = list(iid_to_sku_lookup.values())
+vc_batch = 30
+for i in range(0, len(lookup_skus), vc_batch):
+    batch = lookup_skus[i:i+vc_batch]
+    r = jst_call('/open/sku/query', {'sku_ids': ','.join(batch), 'page_index': 1, 'page_size': 50})
+    if r.get('code') == 0:
+        for s in r.get('data', {}).get('datas', []):
+            iid = s.get('i_id', '')
+            vc = s.get('vc_name', '') or s.get('category', '') or ''
+            if iid:
+                vc_cache[iid] = vc
+    for sid in batch:
+        iid = all_invs.get(sid, {}).get('i_id', '')
+        if iid and iid not in vc_cache:
+            vc_cache[iid] = ''
+    if (i // vc_batch) % 20 == 0 and i > 0:
+        print(f"  vc lookup: {i}/{len(lookup_skus)}", flush=True)
+    time.sleep(API_DELAY)
+
+with open(vc_cache_path, 'w') as f:
+    json.dump(vc_cache, f, ensure_ascii=False)
+print(f"  vc_name cache: {len(vc_cache)} i_ids", flush=True)
+
+# Keep only 定制
+custom_invs = {}
+for sid, inv in all_invs.items():
+    iid = inv.get('i_id', '')
+    if vc_cache.get(iid, '') == '定制':
+        custom_invs[sid] = inv
+print(f"  定制 SKUs: {len(custom_invs)} (filtered from {len(all_invs)})", flush=True)
+all_invs = custom_invs
 
 # ═══════════════════════════════════════════
 # Step 2: Group by i_id (style)
@@ -258,6 +312,41 @@ for seg in range(13):  # 90 days
 print(f"  Found inbound dates for {len(io_date_map)} styles", flush=True)
 
 # ═══════════════════════════════════════════
+# Step 4b: Fetch latest inbound date from JST
+# ═══════════════════════════════════════════
+print("\nStep 4b: Fetching latest inbound dates", flush=True)
+io_date_map = {}
+for seg in range(13):
+    seg_end = now - timedelta(days=7 * seg)
+    seg_start = seg_end - timedelta(days=7)
+    page = 1
+    while page <= 200:
+        r = jst_call('/open/other/inout/query', {
+            'start_time': seg_start.strftime('%Y-%m-%d %H:%M:%S'),
+            'end_time': seg_end.strftime('%Y-%m-%d %H:%M:%S'),
+            'type': 'in',
+            'page_index': page, 'page_size': 50,
+        })
+        if r.get('code') != 0:
+            break
+        datas = r['data'].get('datas', [])
+        if not datas:
+            break
+        for rec in datas:
+            for it in rec.get('items', []):
+                i_id = it.get('i_id', '')
+                if i_id in styles_map:
+                    io_time = rec.get('io_date', '') or rec.get('created', '') or ''
+                    if io_time and (not io_date_map.get(i_id) or io_time > io_date_map[i_id]):
+                        io_date_map[i_id] = io_time
+        if not r['data'].get('has_next', False):
+            break
+        page += 1
+        time.sleep(API_DELAY)
+    time.sleep(API_DELAY)
+print(f"  Found inbound dates for {len(io_date_map)} styles", flush=True)
+
+# ═══════════════════════════════════════════
 # Step 5: Assemble custom_inventory.json
 # ═══════════════════════════════════════════
 print("\nStep 5: Assembling custom_inventory.json", flush=True)
@@ -389,7 +478,16 @@ print(f"  Total lock: {total_lock}", flush=True)
 print(f"  With salesperson: {sum(1 for s in styles if s['salesperson'])}", flush=True)
 print(f"  With pic: {sum(1 for s in styles if s.get('pic'))}", flush=True)
 print(f"  With io_date: {sum(1 for s in styles if s.get('io_date'))}", flush=True)
+print(f"  With io_date: {sum(1 for s in styles if s.get('io_date'))}", flush=True)
 print(f"{'='*60}", flush=True)
+
+# Auto git push
+import subprocess
+os.chdir(REPO)
+subprocess.run(['git', 'add', '-A'], check=True)
+subprocess.run(['git', 'commit', '-m', f'update custom inventory: {len(styles)} styles, {total_skus} SKUs, vc_name=定制'], check=True)
+subprocess.run(['git', 'push', 'origin', 'main'], check=True)
+print("✅ Pushed to GitHub", flush=True)
 
 # Auto git push
 import subprocess

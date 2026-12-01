@@ -593756,5 +593756,17 @@
     "name": "长裤",
     "created": "2025-03-07 20:14:07",
     "labels": "停产产品"
+  },
+  "DZCT251014-73": {
+    "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20251022/73D394A18AC6488FA58D3DFB493EBA37.jpeg?name=05478b5d-bd83-4145-828a-35cc9fd643c6",
+    "name": "定制",
+    "created": "2025-10-22 18:57:50",
+    "labels": null
+  },
+  "DZKZ260724-91": {
+    "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260921/FC7D75DBF4A44CA0B8631F223A2526E1.png?name=f89b1c3d-9435-48a4-b533-d2088793a297",
+    "name": "定制",
+    "created": "2026-09-21 11:01:35",
+    "labels": null
   }
 }
