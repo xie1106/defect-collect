@@ -127,7 +127,7 @@ for i in range(0, len(lookup_skus), vc_batch):
     if r.get('code') == 0:
         for s in r.get('data', {}).get('datas', []):
             iid = s.get('i_id', '')
-            vc = s.get('vc_name', '') or s.get('category', '') or ''
+            vc = s.get('category', '') or ''
             if iid:
                 vc_cache[iid] = vc
     for sid in batch:
