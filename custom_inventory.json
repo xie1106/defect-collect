@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02 15:55:56",
+  "updated_at": "2026-12-02 15:46:33",
   "total_styles": 100,
   "total_skus": 377,
   "total_qty": 10588,
@@ -11,10 +11,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260313/928B8ED7DDB8469DAB2AF27A58A05709.png?name=d399584b-eda6-4be7-9e35-a97681a3f98a",
-      "salesperson": {
-        "name": "朱家豪",
-        "team": "国内定制-蓝队"
-      },
+      "salesperson": "朱家豪",
       "io_date": "",
       "created": "2026-03-13",
       "warehouse": [
@@ -42,12 +39,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260728/10FAE6611F514C06BC992401ABC571E1.png?name=bd5ce43e-b0ca-4185-922a-4da50312d540",
-      "salesperson": {
-        "name": "鹏哥",
-        "team": "",
-        "manual": true
-      },
-      "io_date": "",
+      "salesperson": "鹏哥",
+      "io_date": "2026-09-11",
       "created": "2026-07-28",
       "warehouse": [
         ""
@@ -118,12 +111,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260728/8ABB424E5B894240A035E8B0214DD83B.png?name=ade0396c-7ed8-4d10-910c-0f7c59a24b04",
-      "salesperson": {
-        "name": "鹏哥",
-        "team": "",
-        "manual": true
-      },
-      "io_date": "",
+      "salesperson": "鹏哥",
+      "io_date": "2026-09-11",
       "created": "2026-07-28",
       "warehouse": [
         ""
@@ -194,11 +183,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260519/70CE9C3C694C463DA3A1A588F65EFCF2.png?name=84ff159b-60cf-4eac-aaa0-3ae6f650a6ae",
-      "salesperson": {
-        "name": "罗伟仪",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "罗伟仪",
+      "io_date": "2026-09-11",
       "created": "2026-05-19",
       "warehouse": [
         ""
@@ -324,11 +310,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260519/FE9E224BCB994A719BE6963C98B7089F.png?name=d935aa53-cc61-41a1-9d1b-b5e67fec938b",
-      "salesperson": {
-        "name": "罗伟仪",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "罗伟仪",
+      "io_date": "2026-09-11",
       "created": "2026-05-19",
       "warehouse": [
         ""
@@ -454,10 +437,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260508/C8B44B8F4A1C464FA6D45C95E49120FA.png?name=2f1be51a-b58b-4db0-986b-8e5931931834",
-      "salesperson": {
-        "name": "邓正瑶",
-        "team": "国内批发-橙队"
-      },
+      "salesperson": "邓正瑶",
       "io_date": "",
       "created": "2026-05-13",
       "warehouse": [
@@ -485,11 +465,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260526/C0369C08272E4AF2B1BE9BD21F0A4AE0.png?name=1b02a573-676b-45c8-af9a-71e6cd325bb8",
-      "salesperson": {
-        "name": "罗伟仪",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "罗伟仪",
+      "io_date": "2026-07-21",
       "created": "2026-05-26",
       "warehouse": [
         ""
@@ -549,11 +526,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260526/17B97175ED3443C58DF333571F92D3E1.png?name=8b5f666a-b769-442e-8c0b-bec47a0a830c",
-      "salesperson": {
-        "name": "罗伟仪",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "罗伟仪",
+      "io_date": "2026-09-11",
       "created": "2026-05-26",
       "warehouse": [
         ""
@@ -613,11 +587,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260519/CB9CFCE4947A416896F4DD18CF469B0D.png?name=46857841-29a0-4c84-8ab5-240f04795020",
-      "salesperson": {
-        "name": "罗伟仪",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "罗伟仪",
+      "io_date": "2026-06-28",
       "created": "2026-05-19",
       "warehouse": [
         ""
@@ -754,11 +725,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260526/3053ED9ACE434E3F810418C454B3AA4B.png?name=490c298e-1dae-4dd8-8e65-26919f9d43f6",
-      "salesperson": {
-        "name": "罗伟仪",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "罗伟仪",
+      "io_date": "2026-07-13",
       "created": "2026-05-26",
       "warehouse": [
         ""
@@ -818,11 +786,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260526/7545A2F3485E4B49936430A7D789A906.png?name=3ec38c76-e5a8-4371-ba50-f24d1241796d",
-      "salesperson": {
-        "name": "罗伟仪",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "罗伟仪",
+      "io_date": "2026-09-11",
       "created": "2026-05-26",
       "warehouse": [
         ""
@@ -882,11 +847,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260821/4E302A805C214D52941CE601EC55912F.png?name=62f0f84e-b6a7-476c-88ea-7e5a7c750638",
-      "salesperson": {
-        "name": "刘胜楠",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "刘胜楠",
+      "io_date": "2026-10-15",
       "created": "2026-08-21",
       "warehouse": [
         ""
@@ -924,11 +886,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260820/03DC0C2180434B28ACEA7C75BFDA1005.png?name=4951f6ab-b440-4d06-8796-5576a99549d8",
-      "salesperson": {
-        "name": "邓正瑶",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "邓正瑶",
+      "io_date": "2026-09-17",
       "created": "2026-08-20",
       "warehouse": [
         ""
@@ -966,11 +925,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260818/B4E629347FE94715BABC4FAE622304C6.png?name=c8c1c2dd-36ae-411b-89f9-1aab746769f2",
-      "salesperson": {
-        "name": "邓正瑶",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "邓正瑶",
+      "io_date": "2026-09-17",
       "created": "2026-08-18",
       "warehouse": [
         ""
@@ -1008,11 +964,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260820/61CBD8A68E4E4BC19B358E6D48FCF230.png?name=c8854f90-0802-4b7d-a8db-7414cbde12d0",
-      "salesperson": {
-        "name": "邓正瑶",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "邓正瑶",
+      "io_date": "2026-09-21",
       "created": "2026-08-20",
       "warehouse": [
         ""
@@ -1050,11 +1003,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260818/D50B1D0E21DD40FDB24E0469BAA93495.png?name=1525db08-d871-4d70-9a32-fcde9d56ab60",
-      "salesperson": {
-        "name": "邓正瑶",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "邓正瑶",
+      "io_date": "2026-10-19",
       "created": "2026-08-18",
       "warehouse": [
         ""
@@ -1114,11 +1064,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260818/DFCFF9FCDF054973B083B78D7FB68F14.png?name=cd08c25e-db4b-4621-9739-2940000ceb0f",
-      "salesperson": {
-        "name": "邓正瑶",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "邓正瑶",
+      "io_date": "2026-09-16",
       "created": "2026-08-18",
       "warehouse": [
         ""
@@ -1157,7 +1104,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260921/0606EFEC4A9A415EA82BF99168D3F39B.png?name=9aad926c-2844-43ac-b425-044d874fcc36",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-10-13",
       "created": "2026-09-21",
       "warehouse": [
         ""
@@ -1195,10 +1142,7 @@
       "name": "定制",
       "labels": null,
       "pic": null,
-      "salesperson": {
-        "name": "李秋玲",
-        "team": ""
-      },
+      "salesperson": "李秋玲",
       "io_date": "",
       "created": "2025-06-11",
       "warehouse": [
@@ -1226,11 +1170,7 @@
       "name": "OCTTFLAB",
       "labels": "停产产品",
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260930/208ACF8BF4A54A36BBC073271F30E993.jpeg?name=7fa1cff0-5088-4772-afd7-0a3e8c9e78be",
-      "salesperson": {
-        "name": "邓正瑶",
-        "team": "",
-        "manual": true
-      },
+      "salesperson": "邓正瑶",
       "io_date": "",
       "created": "2024-03-12",
       "warehouse": [
@@ -1258,11 +1198,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://cbu01.alicdn.com/img/ibank/O1CN01Sjdp8429NFIIMptF7_!!2385118055-0-cib.jpg",
-      "salesperson": {
-        "name": "邓正瑶",
-        "team": "国内批发-橙队"
-      },
-      "io_date": "",
+      "salesperson": "邓正瑶",
+      "io_date": "2026-10-21",
       "created": "2025-08-05",
       "warehouse": [
         ""
@@ -1289,11 +1226,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261010/3D567D7F081740568170058D21C7A3D2.png?name=9356f52f-b3b9-4b0c-b053-5630fde39262",
-      "salesperson": {
-        "name": "不如不睡",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "不如不睡",
+      "io_date": "2026-11-07",
       "created": "2026-10-10",
       "warehouse": [
         ""
@@ -1375,11 +1309,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://cbu01.alicdn.com/img/ibank/O1CN01TkkGke29NFOZFk4p0_!!2385118055-0-cib.jpg",
-      "salesperson": {
-        "name": "冯佩珊",
-        "team": "",
-        "manual": true
-      },
+      "salesperson": "冯佩珊",
       "io_date": "",
       "created": "2025-09-18",
       "warehouse": [
@@ -1407,11 +1337,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260518/B3E3B095530944D2A2ED6F3EA9E64835.png?name=41973a9b-382a-4fa8-a89a-85d2a83849c0",
-      "salesperson": {
-        "name": "刘胜楠",
-        "team": "国内定制-蓝队"
-      },
-      "io_date": "",
+      "salesperson": "刘胜楠",
+      "io_date": "2026-06-04",
       "created": "2026-05-18",
       "warehouse": [
         ""
@@ -1449,11 +1376,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260522/D00465F4BAC94434838E6CED7EB07007.png?name=cd966f50-bc1a-4823-98c1-38b0d9e26d6e",
-      "salesperson": {
-        "name": "刘胜楠",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "刘胜楠",
+      "io_date": "2026-10-15",
       "created": "2026-05-22",
       "warehouse": [
         ""
@@ -1480,11 +1404,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260821/DAE82A15CAFB4821B05DCAF1BFFDAD18.png?name=15272667-feb2-4d50-a6ae-72cc349e8d05",
-      "salesperson": {
-        "name": "汉娜Hannah🎈",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "汉娜Hannah🎈",
+      "io_date": "2026-10-23",
       "created": "2026-08-21",
       "warehouse": [
         ""
@@ -1511,10 +1432,7 @@
       "name": "定制长袖衬衣",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20251210/789FED0E8DA54E5B8362D2BA25293B26.jpeg?name=95fe2259-9687-464b-884b-05d446930955",
-      "salesperson": {
-        "name": "冯佩珊",
-        "team": "国内批发-橙队"
-      },
+      "salesperson": "冯佩珊",
       "io_date": "",
       "created": "2025-12-10",
       "warehouse": [
@@ -1543,7 +1461,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20251022/73D394A18AC6488FA58D3DFB493EBA37.jpeg?name=05478b5d-bd83-4145-828a-35cc9fd643c6",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-12-01",
       "created": "2025-10-22",
       "warehouse": [
         ""
@@ -1603,11 +1521,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260105/2530FCDB11CD4E98BF8C658390639C3D.jpeg?name=b148f23c-4203-4ea8-afc4-64f377793e71",
-      "salesperson": {
-        "name": "莫紫珊",
-        "team": "国际定制 -- 金队"
-      },
-      "io_date": "",
+      "salesperson": "莫紫珊",
+      "io_date": "2026-06-25",
       "created": "2026-01-05",
       "warehouse": [
         ""
@@ -1689,11 +1604,8 @@
       "name": "定制",
       "labels": "水果棉面料",
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260522/25E4402090AB48BB986B4D35158A4C2E.png?name=6e6f1bed-0dea-43ae-8407-1468647fd1c6",
-      "salesperson": {
-        "name": "莫紫珊",
-        "team": "国际定制 -- 金队"
-      },
-      "io_date": "",
+      "salesperson": "莫紫珊",
+      "io_date": "2026-06-22",
       "created": "2026-05-22",
       "warehouse": [
         ""
@@ -1720,12 +1632,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260723/55FBD1D109274DB6BD595BACF8F6F483.png?name=1af903d5-439e-4f52-9964-05de5a8f59c9",
-      "salesperson": {
-        "name": "彭培强",
-        "team": "",
-        "manual": false
-      },
-      "io_date": "",
+      "salesperson": "彭培强",
+      "io_date": "2026-12-01",
       "created": "2026-07-23",
       "warehouse": [
         ""
@@ -1797,7 +1705,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261027/A35E226054F14951B4534AD862B7A7AD.png?name=b22397e0-8c67-42af-8fda-93d4dcd9a63b",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-17",
       "created": "2026-10-27",
       "warehouse": [
         ""
@@ -1825,7 +1733,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261109/2CA05D3FD1934ADD969204C6F4804676.png?name=5a0d30fd-6817-4806-a9e7-bae893faee2b",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-30",
       "created": "2026-11-09",
       "warehouse": [
         ""
@@ -1863,10 +1771,7 @@
       "name": "定制外套",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260110/77C554CD73584B3FAC39CE4BE908EEC8.jpeg?name=04809b4c-8bd0-4835-95d9-e922251399d4",
-      "salesperson": {
-        "name": "冯佩珊",
-        "team": "国内批发-橙队"
-      },
+      "salesperson": "冯佩珊",
       "io_date": "",
       "created": "2026-01-10",
       "warehouse": [
@@ -1905,10 +1810,7 @@
       "name": "定制卫衣",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260110/35B474DBF01D42A08B34B05489A569FF.jpeg?name=3e064eab-5660-4c6e-b62e-a409106a4e7f",
-      "salesperson": {
-        "name": "冯佩珊",
-        "team": ""
-      },
+      "salesperson": "冯佩珊",
       "io_date": "",
       "created": "2026-01-10",
       "warehouse": [
@@ -1936,10 +1838,7 @@
       "name": "定制长裤",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260110/4AC824242F234719BCDE9C5002004339.jpeg?name=23a58a5e-7fd7-4733-b678-eb0e8a3ea0bd",
-      "salesperson": {
-        "name": "冯佩珊",
-        "team": "国内批发-橙队"
-      },
+      "salesperson": "冯佩珊",
       "io_date": "",
       "created": "2026-01-10",
       "warehouse": [
@@ -1967,11 +1866,8 @@
       "name": "定制",
       "labels": null,
       "pic": null,
-      "salesperson": {
-        "name": "snow.💕",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "snow.💕",
+      "io_date": "2026-11-09",
       "created": "2023-12-16",
       "warehouse": [
         ""
@@ -2042,11 +1938,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/ItemSku/10188262/20260403/912AB71CC3064C49A9238965A6CAA170.jpeg?name=5d58d638-15df-431c-8570-1c2c38cd365b",
-      "salesperson": {
-        "name": "潘嘉瑜",
-        "team": "国内定制-蓝队"
-      },
-      "io_date": "",
+      "salesperson": "潘嘉瑜",
+      "io_date": "2026-07-28",
       "created": "2026-03-12",
       "warehouse": [
         ""
@@ -2106,11 +1999,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260108/79B519ABFF0E48CA9637AAE937681B85.jpeg?name=07288eef-dc8c-43bf-8a6b-5ed87d5d4dca",
-      "salesperson": {
-        "name": "潘嘉瑜",
-        "team": "国内定制-蓝队"
-      },
-      "io_date": "",
+      "salesperson": "潘嘉瑜",
+      "io_date": "2026-07-28",
       "created": "2026-01-08",
       "warehouse": [
         ""
@@ -2159,11 +2049,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260911/4724692D326A41C2A4A3C55FD534E3E4.png?name=77b921c3-bb49-4f1d-bafe-70bed8042f61",
-      "salesperson": {
-        "name": "汉娜Hannah🎈",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "汉娜Hannah🎈",
+      "io_date": "2026-10-22",
       "created": "2026-09-15",
       "warehouse": [
         ""
@@ -2312,7 +2199,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260921/FC7D75DBF4A44CA0B8631F223A2526E1.png?name=f89b1c3d-9435-48a4-b533-d2088793a297",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-12-02",
       "created": "2026-09-21",
       "warehouse": [
         ""
@@ -2461,7 +2348,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261109/DCAD2849A49C492BBE80B5EC88DAA511.png?name=16bae5c8-e527-4a30-9b5a-be2185061ee2",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-30",
       "created": "2026-11-09",
       "warehouse": [
         ""
@@ -2544,7 +2431,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261109/DB1B5AC14B594CC5831807F12A3AC1F0.png?name=22ed122d-b0af-4987-a7d8-9a668ef6a07b",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-30",
       "created": "2026-11-09",
       "warehouse": [
         ""
@@ -2626,11 +2513,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260612/5B81DCC23480476CBCC3831F57B7CA45.png?name=5bea97bf-a4d7-4444-907c-d92dedcc5603",
-      "salesperson": {
-        "name": "张佳慧",
-        "team": "运营"
-      },
-      "io_date": "",
+      "salesperson": "张佳慧",
+      "io_date": "2026-06-30",
       "created": "2026-06-12",
       "warehouse": [
         ""
@@ -2658,7 +2542,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260827/DF7F4D98D85F465E81BFD10612BD425B.png?name=74024a5b-e666-4e8e-9ed1-51faa3e58d7a",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-20",
       "created": "2026-08-27",
       "warehouse": [
         ""
@@ -2685,10 +2569,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260928/0A33922E12574E39A1843E09AD261F7E.png?name=bfde534663317bf07fde21e5576b3d43_935e7d_DZTX250317-74.png",
-      "salesperson": {
-        "name": "敬健浩",
-        "team": "国内定制-蓝队"
-      },
+      "salesperson": "敬健浩",
       "io_date": "",
       "created": "2025-03-25",
       "warehouse": [
@@ -2738,11 +2619,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260930/CAF6E99CBD3C4FCEBBFE4195A857C616.jpeg?name=04886f71-ffbe-4aff-b90d-3c8a59353cec",
-      "salesperson": {
-        "name": "邓正瑶",
-        "team": "",
-        "manual": true
-      },
+      "salesperson": "邓正瑶",
       "io_date": "",
       "created": "2025-05-21",
       "warehouse": [
@@ -2770,11 +2647,8 @@
       "name": "定制",
       "labels": "水果棉面料",
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260312/15D9F066B0804C6B87BAE8D9985F6265.png?name=230dbd2d-5ae1-4681-a192-3ffb018fe605",
-      "salesperson": {
-        "name": "潘嘉瑜",
-        "team": "国内定制-蓝队"
-      },
-      "io_date": "",
+      "salesperson": "潘嘉瑜",
+      "io_date": "2026-07-28",
       "created": "2026-03-12",
       "warehouse": [
         ""
@@ -2823,10 +2697,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260317/E77CCBAABE244DBDB3E5188EE99E8E61.png?name=4b65b23b-d468-4ad5-90fb-4757ebed0a37",
-      "salesperson": {
-        "name": "冯佩珊",
-        "team": ""
-      },
+      "salesperson": "冯佩珊",
       "io_date": "",
       "created": "2026-03-17",
       "warehouse": [
@@ -2854,10 +2725,7 @@
       "name": "定制",
       "labels": "鲁道夫汗跑面料",
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260204/E5BED99A7A554FCAA2174D75E24DF808.jpeg?name=83feded8-d5b6-4958-ba7a-f4158e302b41",
-      "salesperson": {
-        "name": "潘嘉瑜",
-        "team": "国内定制-蓝队"
-      },
+      "salesperson": "潘嘉瑜",
       "io_date": "",
       "created": "2026-02-04",
       "warehouse": [
@@ -2929,11 +2797,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260601/1467EDBCBFAD433E84CD16E2270BFD40.png?name=a94e0423-07f3-4ab3-bcfa-d229859e7bb6",
-      "salesperson": {
-        "name": "罗伟仪",
-        "team": "国际定制 -- 金队"
-      },
-      "io_date": "",
+      "salesperson": "罗伟仪",
+      "io_date": "2026-09-18",
       "created": "2026-06-01",
       "warehouse": [
         ""
@@ -2960,11 +2825,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260723/ED9DAB50D1684C20A485212098AD59C1.png?name=05fde40e-044a-4a1f-9ba0-1d53f2375ad5",
-      "salesperson": {
-        "name": "刘胜楠",
-        "team": "国内定制-蓝队"
-      },
-      "io_date": "",
+      "salesperson": "刘胜楠",
+      "io_date": "2026-08-15",
       "created": "2026-07-23",
       "warehouse": [
         ""
@@ -2991,11 +2853,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260512/B6104733DAC246BF87F641A8BBBDCC75.png?name=b68f3c0c-e6fd-4386-92d7-6d5e7e4b8fb0",
-      "salesperson": {
-        "name": "敬健浩",
-        "team": "国内定制-蓝队"
-      },
-      "io_date": "",
+      "salesperson": "敬健浩",
+      "io_date": "2026-06-08",
       "created": "2026-05-12",
       "warehouse": [
         ""
@@ -3066,11 +2925,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260520/030074B9CAE0449584D24D4690AFE02D.png?name=d91d3e95-2e66-4bb0-8874-cc2eb88f8b7a",
-      "salesperson": {
-        "name": "邓正瑶",
-        "team": "国内批发-橙队"
-      },
-      "io_date": "",
+      "salesperson": "邓正瑶",
+      "io_date": "2026-08-12",
       "created": "2026-05-20",
       "warehouse": [
         ""
@@ -3097,11 +2953,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260618/488AEA9C650A4A4EAC46C5D540CA67E1.png?name=20bfcc8d-015d-466a-b80a-ce4c8fdfc9dd",
-      "salesperson": {
-        "name": "冯佩珊",
-        "team": "国内批发-橙队"
-      },
-      "io_date": "",
+      "salesperson": "冯佩珊",
+      "io_date": "2026-07-19",
       "created": "2026-06-18",
       "warehouse": [
         ""
@@ -3128,12 +2981,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260618/12F5ED36C02749FD9626126FDAAFB7CF.png?name=c8fcc4bf-8978-4081-a76c-524dd4d5ba40",
-      "salesperson": {
-        "name": "冯佩珊",
-        "team": "",
-        "manual": true
-      },
-      "io_date": "",
+      "salesperson": "冯佩珊",
+      "io_date": "2026-07-19",
       "created": "2026-06-18",
       "warehouse": [
         ""
@@ -3160,12 +3009,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260618/2C4E7D14252D4653BC0BDC5B37892216.png?name=ab33d529-dd06-4576-880a-3de6b77422ba",
-      "salesperson": {
-        "name": "冯佩珊",
-        "team": "",
-        "manual": true
-      },
-      "io_date": "",
+      "salesperson": "冯佩珊",
+      "io_date": "2026-07-19",
       "created": "2026-06-18",
       "warehouse": [
         ""
@@ -3193,7 +3038,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261109/DBA2CA6AEDB947F5B359641613BC1626.png?name=f57dab08-720b-48ea-857a-3494bae3bb04",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-16",
       "created": "2026-11-09",
       "warehouse": [
         ""
@@ -3264,11 +3109,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260627/D30A9D7AA19545D89A887918DB19C517.png?name=c4dc1563-2bf5-4c74-a4c7-d21f6e8c773e",
-      "salesperson": {
-        "name": "刘晓霞",
-        "team": "国内定制-蓝队"
-      },
-      "io_date": "",
+      "salesperson": "刘晓霞",
+      "io_date": "2026-09-08",
       "created": "2026-06-27",
       "warehouse": [
         ""
@@ -3306,11 +3148,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260708/62B26AC6D7EB4E00A6598BAB201EE974.png?name=f5560ff1-7c6d-4a1f-a526-df5a00743287",
-      "salesperson": {
-        "name": "梁铭恩",
-        "team": "国际定制 -- 金队"
-      },
-      "io_date": "",
+      "salesperson": "梁铭恩",
+      "io_date": "2026-08-20",
       "created": "2026-07-28",
       "warehouse": [
         ""
@@ -3370,11 +3209,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260710/43E1E055616A45BB972772B8F524E1D4.png?name=2a2773c5-e247-4672-a47a-4ef0a88e5f86",
-      "salesperson": {
-        "name": "邓正瑶",
-        "team": "国内批发-橙队"
-      },
-      "io_date": "",
+      "salesperson": "邓正瑶",
+      "io_date": "2026-07-25",
       "created": "2026-07-10",
       "warehouse": [
         ""
@@ -3401,11 +3237,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261012/B3F444D1C3FB4790BCDF8D6F367C1373.png?name=10949c2a-8dd3-43cf-874d-30a5869f0988",
-      "salesperson": {
-        "name": "小小小玉",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "小小小玉",
+      "io_date": "2026-11-20",
       "created": "2026-10-12",
       "warehouse": [
         ""
@@ -3542,11 +3375,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260807/2783BF5CB8F049A18F6B3437BE2475A3.png?name=6bb3b8cf-5301-4b0c-977c-71c7b9dc057b",
-      "salesperson": {
-        "name": "刘晓霞",
-        "team": "国内定制-蓝队"
-      },
-      "io_date": "",
+      "salesperson": "刘晓霞",
+      "io_date": "2026-08-27",
       "created": "2026-08-07",
       "warehouse": [
         ""
@@ -3584,11 +3414,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260807/9682EB9C90D04B41A760358BAFB1231A.png?name=6ca7ad61-9c04-4631-b3b3-cbd239f18918",
-      "salesperson": {
-        "name": "刘江滔",
-        "team": "国内定制-蓝队"
-      },
-      "io_date": "",
+      "salesperson": "刘江滔",
+      "io_date": "2026-08-21",
       "created": "2026-08-07",
       "warehouse": [
         ""
@@ -3615,11 +3442,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260820/0C7A4C6CCFD443B0AB655DA2DDC43B5B.png?name=f07b4537-b480-49a5-ad82-4e2bffa6cdf6",
-      "salesperson": {
-        "name": "周乐",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "周乐",
+      "io_date": "2026-09-09",
       "created": "2026-08-20",
       "warehouse": [
         ""
@@ -3658,7 +3482,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260824/332C3D7F239B43EFAFFFA0BE668C2583.jpeg?name=b7ad6afd-7e5a-4440-b013-f36e950db8ae",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-30",
       "created": "2026-08-31",
       "warehouse": [
         ""
@@ -3697,7 +3521,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261028/C22936EC804A4CCCA6EA911AE6D25D12.png?name=e6c1717d-bcad-4f92-811b-d578f1bb00d8",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-17",
       "created": "2026-10-28",
       "warehouse": [
         ""
@@ -3846,7 +3670,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261028/EDDB1AE5A91349C8A8EB6EFBE5FD88AD.png?name=794e3749-bbc0-489f-beec-40ebb28b470e",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-19",
       "created": "2026-10-28",
       "warehouse": [
         ""
@@ -3918,7 +3742,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261028/E10B3AD41E0E491199D7EC4858EE62BD.png?name=7b628f39-6c4e-43eb-8699-13c163d42593",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-19",
       "created": "2026-10-28",
       "warehouse": [
         ""
@@ -3990,7 +3814,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261107/E168D81B612E437FB32E284DAD216DCA.png?name=2ae25c79-e3cd-4189-a994-0e0555ed333f",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-28",
       "created": "2026-11-07",
       "warehouse": [
         ""
@@ -4139,7 +3963,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261107/641F5FCD07C7436086B6520025705435.png?name=b639e38d-c1ed-44c4-a433-6a0d22171b53",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-28",
       "created": "2026-11-07",
       "warehouse": [
         ""
@@ -4287,11 +4111,8 @@
       "name": "2301SS防晒衣外套",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260318/DCA6FA624A4042029CA4ED68839F559F.png?name=32acddff-dd1a-405a-a012-d37d769309f4",
-      "salesperson": {
-        "name": "刘江滔",
-        "team": "国内定制-蓝队"
-      },
-      "io_date": "",
+      "salesperson": "刘江滔",
+      "io_date": "2026-08-12",
       "created": "2023-09-16",
       "warehouse": [
         ""
@@ -4319,7 +4140,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260616/71FB741E6A984C7DAC5BA2DEF41E0DFF.png?name=6c8842e6-b3ad-4e8d-acc2-8c64c6792c63",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-25",
       "created": "2026-06-16",
       "warehouse": [
         ""
@@ -4424,7 +4245,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260616/86DBE517D41A418E9B75C1B1757ABE61.png?name=ceb830c3-550b-4960-b3a6-c6c146589648",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-26",
       "created": "2026-06-16",
       "warehouse": [
         ""
@@ -4451,11 +4272,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260928/0C1DFEBED5D042A882D5EFB4FA05D5A0.png?name=61d08ed3-c8f9-48de-8c3b-0cb3d90652a5",
-      "salesperson": {
-        "name": "敬健浩",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "敬健浩",
+      "io_date": "2026-11-11",
       "created": "2026-09-28",
       "warehouse": [
         ""
@@ -4515,11 +4333,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260928/9A3CA5EF70954F2CAD67B6011CED8D81.png?name=1e715a1d-ca16-4144-85cb-1658eb389cf4",
-      "salesperson": {
-        "name": "捷展-阿浩",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "捷展-阿浩",
+      "io_date": "2026-11-11",
       "created": "2026-09-28",
       "warehouse": [
         ""
@@ -4590,11 +4405,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260930/C46BFDD5C6C64CDB94C73B5A4726D5CB.png?name=5b787cf6-d542-4b68-9bac-20a38357e76f",
-      "salesperson": {
-        "name": "捷展-阿浩",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "捷展-阿浩",
+      "io_date": "2026-11-10",
       "created": "2026-09-30",
       "warehouse": [
         ""
@@ -4665,11 +4477,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260930/3BDE3554736048F98989D0FB16BBC2C6.png?name=3f82be38-85aa-4e4c-a628-e6b040f262c6",
-      "salesperson": {
-        "name": "捷展-阿浩",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "捷展-阿浩",
+      "io_date": "2026-11-10",
       "created": "2026-09-30",
       "warehouse": [
         ""
@@ -4741,7 +4550,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261012/FCD7D87B04CB406F9B26AFA599567F11.png?name=0955d322-7364-4cf8-b1bc-eb420eef4cbf",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-12",
       "created": "2026-10-12",
       "warehouse": [
         ""
@@ -4835,7 +4644,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261104/75B5A3440B5A4F83AEA71068E2599F26.png?name=1d19d043-bfcc-49a9-b51a-cada454f2635",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-30",
       "created": "2026-11-04",
       "warehouse": [
         ""
@@ -4907,7 +4716,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261030/DB51D1ECC5814215910B79FDE3D7D1CA.png?name=2fed9309-c70d-4aaa-834a-d02c4426d239",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-24",
       "created": "2026-10-30",
       "warehouse": [
         ""
@@ -4979,7 +4788,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261030/6852A1BC15D0484CBEF727CE91B6312B.png?name=97aa2d5d-5f86-40cb-a2ce-b9f38e864c4b",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-20",
       "created": "2026-10-30",
       "warehouse": [
         ""
@@ -5051,7 +4860,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261030/137D75476E794E1FBF36DA8A6FD79761.png?name=78488397-6607-402e-838a-7154be7fa4b9",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-19",
       "created": "2026-10-30",
       "warehouse": [
         ""
@@ -5123,7 +4932,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261109/1D0239103F164B30BD1D79D512ACB65C.png?name=a0443974-2f69-4713-8aaa-a7b88141d5ba",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-26",
       "created": "2026-11-09",
       "warehouse": [
         ""
@@ -5173,7 +4982,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261109/7093AC090B784E45BB4D63A0791A4CE3.png?name=9f26635e-199c-4f48-b816-92b218b0078f",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-27",
       "created": "2026-11-09",
       "warehouse": [
         ""
@@ -5255,11 +5064,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260506/8834B725E5564F8EB3169EF7E584D06A.jpg?name=DZWY260131-83-03.jpg",
-      "salesperson": {
-        "name": "莫紫珊",
-        "team": "国际定制 -- 金队"
-      },
-      "io_date": "",
+      "salesperson": "莫紫珊",
+      "io_date": "2026-06-25",
       "created": "2026-05-18",
       "warehouse": [
         ""
@@ -5286,11 +5092,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260824/6600B5C70DDB47208C09F68267D5BD22.jpg?name=DZWY260731-94-03.jpg",
-      "salesperson": {
-        "name": "朱雪榕",
-        "team": "国际定制 -- 金队"
-      },
-      "io_date": "",
+      "salesperson": "朱雪榕",
+      "io_date": "2026-11-12",
       "created": "2026-08-22",
       "warehouse": [
         ""
@@ -5362,7 +5165,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/ItemSku/10188262/20261105/F89F4B8FCBD34A1887F644764CED6ACB.jpg?name=DZWY260901-43-03.jpg",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-30",
       "created": "2026-10-31",
       "warehouse": [
         ""
@@ -5466,10 +5269,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260417/F6EF94B170814E6A83CD69CDA70B92BE.png?name=cd0135b2-f99b-4c50-8d98-58edd41b0df4",
-      "salesperson": {
-        "name": "张玉珠",
-        "team": ""
-      },
+      "salesperson": "张玉珠",
       "io_date": "",
       "created": "2026-04-17",
       "warehouse": [
@@ -5520,7 +5320,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261112/2BCDC8FA49C94792A0FA1481DFCD6249.png?name=e157bf3c-2c5a-478f-adda-cc8d12fae7d7",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-21",
       "created": "2026-11-12",
       "warehouse": [
         ""
@@ -5547,10 +5347,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260413/AFEECBEE163A4D599491F12B4DE1E577.png?name=035617e2-f366-4fc7-a7cd-46a7541b0ff6",
-      "salesperson": {
-        "name": "冯佩珊",
-        "team": "国内批发-橙队"
-      },
+      "salesperson": "冯佩珊",
       "io_date": "",
       "created": "2026-04-13",
       "warehouse": [
@@ -5600,10 +5397,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260413/578089BA80A440249259F128AA53D920.png?name=55828e72-5b1c-491a-aeb7-b9b4f7f29caa",
-      "salesperson": {
-        "name": "冯佩珊",
-        "team": "国内批发-橙队"
-      },
+      "salesperson": "冯佩珊",
       "io_date": "",
       "created": "2026-04-13",
       "warehouse": [
@@ -5631,12 +5425,8 @@
       "name": "定制",
       "labels": "水果棉",
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260605/B23AC6986F544596BB5F54553F516877.png?name=1bb49932-c4b9-4e96-8553-bef91d27f37c",
-      "salesperson": {
-        "name": "冯佩珊",
-        "team": "",
-        "manual": true
-      },
-      "io_date": "",
+      "salesperson": "冯佩珊",
+      "io_date": "2026-06-17",
       "created": "2026-06-05",
       "warehouse": [
         ""
@@ -5663,11 +5453,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261009/120EF49533B24C3CAEBF1F5ABB83A334.png?name=bd7e8493-cbd2-4cb7-9330-a867c4f4278e",
-      "salesperson": {
-        "name": "没有人知道",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "没有人知道",
+      "io_date": "2026-11-07",
       "created": "2026-10-09",
       "warehouse": [
         ""
@@ -5727,11 +5514,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260922/04B0A7B04A6C464A873A0B1732432E82.png?name=578ebba5-9363-4181-98d0-866e7443e45b",
-      "salesperson": {
-        "name": "不如不睡",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "不如不睡",
+      "io_date": "2026-10-15",
       "created": "2026-09-22",
       "warehouse": [
         ""
@@ -5769,11 +5553,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260922/61D1A983E47F4751BE7CCCC9CA3EF116.png?name=b93bb321-1fdd-47b3-bf35-2331a68b6db1",
-      "salesperson": {
-        "name": "不如不睡",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "不如不睡",
+      "io_date": "2026-10-15",
       "created": "2026-09-22",
       "warehouse": [
         ""
@@ -5812,7 +5593,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261028/18313D0895F04ABF8D020EF1A90BBBE5.png?name=215d2171-626d-47b3-8e6b-2cf6fccb711c",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-19",
       "created": "2026-10-28",
       "warehouse": [
         ""
@@ -5883,12 +5664,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260616/BEA1EB8181E84F068ACAE5D54A3220C8.png?name=013c1298-5145-4a72-92c6-4ed499c0eb29",
-      "salesperson": {
-        "name": "林梓仪",
-        "team": "",
-        "manual": true
-      },
-      "io_date": "",
+      "salesperson": "林梓仪",
+      "io_date": "2026-06-29",
       "created": "2026-06-16",
       "warehouse": [
         ""
@@ -5916,7 +5693,7 @@
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261105/914F1C746B464E2BBF7DD8DACF61B83F.png?name=9ed86d73-c462-462a-902b-de0c213d397c",
       "salesperson": "",
-      "io_date": "",
+      "io_date": "2026-11-23",
       "created": "2026-11-05",
       "warehouse": [
         ""
@@ -5998,11 +5775,8 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261008/AFE999FE3399469081A607E1F10819A4.png?name=1c6e749a-5443-43f4-bee2-05228086e633",
-      "salesperson": {
-        "name": "没有人知道",
-        "team": ""
-      },
-      "io_date": "",
+      "salesperson": "没有人知道",
+      "io_date": "2026-11-06",
       "created": "2026-10-08",
       "warehouse": [
         ""
