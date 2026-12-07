@@ -47,7 +47,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
     <title>次品照片收集系统</title>
-    <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js">
+    <script defer src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js">
 // ═══ warehouse独有退货函数 ═══
 async function retryReturn(poId, btn) {
     if (!confirm(`重试采购单 ${poId} 退货？`)) return;
@@ -450,10 +450,10 @@ async function confirmBatch1688Return() {
 }
 
 </script>
-    <script src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
-    <script src="https://unpkg.com/@pdf-lib/fontkit@1.1.1/dist/fontkit.umd.min.js"></script>
-    <script src="https://unpkg.com/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
-    <script src="https://unpkg.com/qrcode-generator@1.4.4/qrcode.js"></script>
+    <script defer src="https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+    <script defer src="https://unpkg.com/@pdf-lib/fontkit@1.1.1/dist/fontkit.umd.min.js"></script>
+    <script defer src="https://unpkg.com/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
+    <script defer src="https://unpkg.com/qrcode-generator@1.4.4/qrcode.js"></script>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: #f5f5f5; height: 100vh; padding: 0; margin: 0; display: flex; flex-direction: column; overflow: hidden; }
@@ -569,7 +569,7 @@ async function confirmBatch1688Return() {
         <div class="search-box">
             <button id="selectAllBtn" onclick="toggleSelectAll()" style="padding:6px 10px;background:#fff;border:1.5px solid #4A90D9;border-radius:8px;font-size:12px;font-weight:600;color:#4A90D9;cursor:pointer;white-space:nowrap;">☐ 全选</button>
             <div style="flex:1;position:relative;min-width:0;">
-                <input type="text" id="searchInput" placeholder="🔍 搜索采购单号/快递单号" inputmode="numeric" oninput="loadHistory()" style="width:100%;padding-right:30px;">
+                <input type="text" id="searchInput" placeholder="🔍 搜索采购单号/快递单号" inputmode="numeric" oninput="scheduleHistorySearch()" style="width:100%;padding-right:30px;">
                 <button onclick="document.getElementById('searchInput').value='';loadHistory();" style="position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:none;font-size:16px;color:#999;cursor:pointer;padding:2px;">✕</button>
             </div>
             <button onclick="searchScan()" style="padding:6px 10px;background:#4A90D9;color:#fff;border:none;border-radius:8px;font-size:12px;">扫码</button>
@@ -897,9 +897,10 @@ function scanSkuCode() {
         <div style="padding:20px;"><button onclick="stopSkuScan()" style="padding:12px 32px;background:#e53e3e;color:#fff;border:none;border-radius:8px;font-size:16px;">取消</button></div>`;
     document.body.appendChild(overlay);
     window._skuScanOverlay = overlay;
-    const scanner = new Html5Qrcode("skuScanReader");
+    const skuFormats = typeof Html5QrcodeSupportedFormats === 'undefined' ? undefined : [Html5QrcodeSupportedFormats.QR_CODE];
+    const scanner = new Html5Qrcode("skuScanReader", skuFormats ? { formatsToSupport: skuFormats } : {});
     window._skuScanner = scanner;
-    scanner.start({facingMode:"environment"},{fps:30,qrbox:250}, code => {
+    scanner.start({facingMode:"environment"},{fps:15,qrbox:250}, code => {
         addOrIncrementSku(code);
         playBeep('success');
         showToast('✓ ' + code, 'green');
@@ -1344,6 +1345,12 @@ function isRefundError(note) {
     return r && ['卖家拒绝','申请失败'].includes(r.status);
 }
 
+let historySearchTimer = null;
+function scheduleHistorySearch() {
+    clearTimeout(historySearchTimer);
+    historySearchTimer = setTimeout(loadHistory, 100);
+}
+
 function loadHistory() {
     const list = getRecords();
     const search = document.getElementById('searchInput').value.trim();
@@ -1388,9 +1395,10 @@ function loadHistory() {
 
     // 按采购单号分组（待处理按PO+供应商合并，有退货/退款的按订单号/状态分开）
     const groups = [];
+    const recordIndexById = new Map(list.map((record, index) => [record.id, index]));
     const pendingMap = {};
     filtered.forEach((r, i) => {
-        const realIdx = list.indexOf(r);
+        const realIdx = recordIndexById.get(r.id) ?? -1;
         r._realIdx = realIdx;
         const rt = parseReturnTag(r.note);
         const ps = getPurchaseRefundStatus(r.po_id, r.note);
@@ -2731,10 +2739,16 @@ function searchScan() {
         <div id="searchScanReader" style="width:100%;max-width:400px;"></div>
         <div style="padding:20px;"><button onclick="stopSearchScan()" style="padding:12px 32px;background:#e53e3e;color:#fff;border:none;border-radius:8px;font-size:16px;">取消</button></div>`;
     document.body.appendChild(overlay);
-    window._searchScanner = new Html5Qrcode("searchScanReader");
+    const searchFormats = typeof Html5QrcodeSupportedFormats === 'undefined' ? undefined : [
+        Html5QrcodeSupportedFormats.QR_CODE, Html5QrcodeSupportedFormats.CODE_128,
+        Html5QrcodeSupportedFormats.CODE_39, Html5QrcodeSupportedFormats.EAN_13,
+        Html5QrcodeSupportedFormats.EAN_8, Html5QrcodeSupportedFormats.ITF,
+        Html5QrcodeSupportedFormats.UPC_A, Html5QrcodeSupportedFormats.UPC_E
+    ];
+    window._searchScanner = new Html5Qrcode("searchScanReader", searchFormats ? { formatsToSupport: searchFormats } : {});
     window._searchScanner.start(
         { facingMode: "environment" },
-        { fps: 30, qrbox: { width: 320, height: 160 } },
+        { fps: 20, qrbox: { width: 320, height: 160 } },
         (text) => {
             document.getElementById('searchInput').value = text;
             loadHistory();
@@ -2759,10 +2773,16 @@ function startScan() {
         <div style="padding:20px;"><button onclick="stopScan()" style="padding:12px 32px;background:#e53e3e;color:#fff;border:none;border-radius:8px;font-size:16px;">取消</button></div>`;
     document.body.appendChild(overlay);
 
-    html5Scanner = new Html5Qrcode("scanReader");
+    const poFormats = typeof Html5QrcodeSupportedFormats === 'undefined' ? undefined : [
+        Html5QrcodeSupportedFormats.QR_CODE, Html5QrcodeSupportedFormats.CODE_128,
+        Html5QrcodeSupportedFormats.CODE_39, Html5QrcodeSupportedFormats.EAN_13,
+        Html5QrcodeSupportedFormats.EAN_8, Html5QrcodeSupportedFormats.ITF,
+        Html5QrcodeSupportedFormats.UPC_A, Html5QrcodeSupportedFormats.UPC_E
+    ];
+    html5Scanner = new Html5Qrcode("scanReader", poFormats ? { formatsToSupport: poFormats } : {});
     html5Scanner.start(
         { facingMode: "environment" },
-        { fps: 30, qrbox: { width: 320, height: 160 }, formatsToSupport: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] },
+        { fps: 20, qrbox: { width: 320, height: 160 } },
         (text) => {
             if (!/^\d{6,}$/.test(text)) {
                 playBeep('error');
