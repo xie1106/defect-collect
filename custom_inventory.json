@@ -1,48 +1,11 @@
 {
-  "updated_at": "2026-12-07 20:25:42",
-  "total_styles": 117,
-  "total_skus": 505,
-  "total_qty": 12988,
-  "total_lock": 5497,
+  "updated_at": "2026-12-07 21:35:31",
+  "total_styles": 113,
+  "total_skus": 500,
+  "total_qty": 12987,
+  "total_lock": 5492,
   "warehouses": [],
   "styles": [
-    {
-      "i_id": "1927",
-      "name": "牛仔长裤",
-      "labels": null,
-      "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261026/62383B1DC45E45E7AFAA6132BAB1556A.png?name=1bae8372-d349-456c-9607-8f1da3a754b1",
-      "salesperson": "",
-      "io_date": "",
-      "created": "2026-10-26 16:24:57",
-      "warehouse": [],
-      "age_days": 42,
-      "total_qty": 1,
-      "total_lock": 2,
-      "skus": [
-        {
-          "sku_id": "192722M",
-          "color": "蓝色",
-          "size": "M",
-          "qty": 1,
-          "avail_qty": 0,
-          "order_lock": 1,
-          "io_date": "",
-          "wh_detail": {},
-          "bins": []
-        },
-        {
-          "sku_id": "192722S",
-          "color": "蓝色",
-          "size": "S",
-          "qty": 0,
-          "avail_qty": -1,
-          "order_lock": 1,
-          "io_date": "",
-          "wh_detail": {},
-          "bins": []
-        }
-      ]
-    },
     {
       "i_id": "A18",
       "name": "定制",
@@ -1538,7 +1501,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/ItemSku/10188262/20261127/0C858182877347CF9E90BED6F1FC0402.jpg",
-      "salesperson": "",
+      "salesperson": "朱家豪",
       "io_date": "",
       "created": "2026-11-27 15:15:38",
       "warehouse": [],
@@ -2058,7 +2021,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261116/A4F1A555F39A40868FFC4AF3733A13F9.png?name=ab26162f-6db8-493c-ae13-807bf8d26ef7",
-      "salesperson": "",
+      "salesperson": "罗伟仪",
       "io_date": "",
       "created": "2026-11-16 11:48:25",
       "warehouse": [],
@@ -2806,7 +2769,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261127/46043DB7DDD742C88B492EF0AB48BAB6.png?name=e71b1d4a-6aa1-4ccc-8199-64e951880fc8",
-      "salesperson": "",
+      "salesperson": "朱家豪",
       "io_date": "",
       "created": "2026-11-27 15:15:38",
       "warehouse": [],
@@ -4254,7 +4217,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/ItemSku/10188262/20261105/FF3E06B4DB75417383EC4F56D0C14810.jpg?name=DZTX260729-34-03.jpg",
-      "salesperson": "",
+      "salesperson": "刘胜楠",
       "io_date": "",
       "created": "2026-11-02 18:52:46",
       "warehouse": [],
@@ -4744,7 +4707,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/ItemSku/10188262/20261105/DCA21A12E5724DCFA672C58971D24DAF.jpg?name=DZTX260901-41-03.jpg",
-      "salesperson": "",
+      "salesperson": "刘胜楠",
       "io_date": "",
       "created": "2026-11-02 14:34:49",
       "warehouse": [],
@@ -4987,7 +4950,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261116/5383B86BBC934B64935BAAFD4BD41366.png?name=89c95558-b1ab-43ca-9742-4c44a0dfc79e",
-      "salesperson": "",
+      "salesperson": "罗伟仪",
       "io_date": "",
       "created": "2026-11-16 11:48:25",
       "warehouse": [],
@@ -5035,7 +4998,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261118/DB14E1734CCC4FB09EFCD64652619690.png?name=03cf0b03-63f9-4455-a0cf-c201ee4d5e4f",
-      "salesperson": "",
+      "salesperson": "敬健浩",
       "io_date": "",
       "created": "2026-11-18 13:46:39",
       "warehouse": [],
@@ -6600,32 +6563,6 @@
       ]
     },
     {
-      "i_id": "F7310",
-      "name": "卫衣",
-      "labels": null,
-      "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261026/2927E6603A3F4EA295064E53BCFC8C33.png?name=6a3f5ebc-aa1c-4279-aaa3-13bf6e7d45d8",
-      "salesperson": "",
-      "io_date": "",
-      "created": "2026-10-26 16:24:57",
-      "warehouse": [],
-      "age_days": 42,
-      "total_qty": 0,
-      "total_lock": 1,
-      "skus": [
-        {
-          "sku_id": "F731005M",
-          "color": "灰色",
-          "size": "M",
-          "qty": 0,
-          "avail_qty": -1,
-          "order_lock": 1,
-          "io_date": "",
-          "wh_detail": {},
-          "bins": []
-        }
-      ]
-    },
-    {
       "i_id": "K5690",
       "name": "牛仔长裤",
       "labels": null,
@@ -7258,58 +7195,6 @@
           "qty": 2,
           "avail_qty": 2,
           "order_lock": 0,
-          "io_date": "",
-          "wh_detail": {},
-          "bins": []
-        }
-      ]
-    },
-    {
-      "i_id": "W390",
-      "name": "长袖T",
-      "labels": null,
-      "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261026/6B71AA0DD6C24FFA8B8A25B50932CBD5.png?name=60206ea3-b278-498c-adbe-46b95bfbaadf",
-      "salesperson": "",
-      "io_date": "",
-      "created": "2026-10-26 16:24:57",
-      "warehouse": [],
-      "age_days": 42,
-      "total_qty": 0,
-      "total_lock": 1,
-      "skus": [
-        {
-          "sku_id": "W39051XL",
-          "color": "图片色",
-          "size": "XL",
-          "qty": 0,
-          "avail_qty": -1,
-          "order_lock": 1,
-          "io_date": "",
-          "wh_detail": {},
-          "bins": []
-        }
-      ]
-    },
-    {
-      "i_id": "W397",
-      "name": "长袖衬衫",
-      "labels": null,
-      "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261207/223B94DF92414FF2B798805474089D8C.png?name=W397.png",
-      "salesperson": "",
-      "io_date": "",
-      "created": "2026-12-07 11:27:48",
-      "warehouse": [],
-      "age_days": 0,
-      "total_qty": 0,
-      "total_lock": 1,
-      "skus": [
-        {
-          "sku_id": "W3972L",
-          "color": "黑色",
-          "size": "L",
-          "qty": 0,
-          "avail_qty": -1,
-          "order_lock": 1,
           "io_date": "",
           "wh_detail": {},
           "bins": []
