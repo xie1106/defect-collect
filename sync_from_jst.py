@@ -208,7 +208,7 @@ for seg in range(5):
 
 # 从出库流水补充颜色尺码（有properties_value）
 print(f"  从出库流水补充颜色尺码...")
-missing_pv = [sid for sid, v in sku_info.items() if not v[1] and not v[2]]
+missing_pv = [sid for sid, v in sku_info.items() if isinstance(v, list) and len(v) > 2 and not v[1] and not v[2]]
 print(f"  缺颜色尺码: {len(missing_pv)} SKU")
 
 for seg in range(3):  # 21天
@@ -225,7 +225,7 @@ for seg in range(3):  # 21天
         datas = r['data'].get('datas', [])
         if not datas: break
         for d in datas:
-            for it in d.get('items', []):
+            for it in (d.get('items') or []):
                 sid = it.get('sku_id', '')
                 pv = it.get('properties_value', '')
                 if sid in sku_info and pv and not sku_info[sid][1]:
@@ -236,7 +236,7 @@ for seg in range(3):  # 21天
         page += 1
         time.sleep(0.2)
 
-still_missing = sum(1 for v in sku_info.values() if not v[1])
+still_missing = sum(1 for v in sku_info.values() if isinstance(v, list) and len(v) > 1 and not v[1])
 with open(sku_path, 'w') as f:
     json.dump(sku_info, f, ensure_ascii=False, indent=2)
 print(f"  SKU信息: {len(sku_info)} 条 (+{new_skus} 新增, {still_missing} 缺颜色)")
