@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 10:56:47",
+  "updated_at": "2026-12-15 12:50:00",
   "total_styles": 111,
   "total_skus": 523,
-  "total_qty": 11892,
-  "total_lock": 3668,
+  "total_qty": 11648,
+  "total_lock": 5658,
   "warehouses": [
     {
       "wms_co_id": 10188262,
@@ -67,11 +67,12 @@
     }
   ],
   "metadata": {
-    "inventory_source": "聚水潭API",
+    "inventory_source": "聚水潭库存与仓位API",
     "category": "定制",
-    "salesperson_source": "保留已有飞鸽映射；本次尚未全量刷新",
-    "warehouse_detail_note": "数量未变的SKU保留上次仓库库位明细；数量变化的SKU待重新核验",
-    "warehouse_detail_previous_updated_at": "2026-12-11 01:44:35"
+    "salesperson_source": "飞鸽订单 creator.profile.name",
+    "warehouse_detail_note": "聚水潭仓位库存API实时核对；仅展示有实际仓位数量的记录",
+    "warehouse_detail_previous_updated_at": "2026-12-11 01:44:35",
+    "warehouse_detail_updated_at": "2026-12-15 12:50:00"
   },
   "styles": [
     {
@@ -106,7 +107,7 @@
               "qty": 30
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -142,7 +143,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -151,7 +152,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260109/E72301AD0D084F0594893B4CE92BC41C.jpeg?name=1e5e3c50-b4ed-4ab3-bf76-2f358705b37d",
-      "salesperson": "",
+      "salesperson": "彭培强",
       "io_date": "2026-12-04",
       "created": "2026-01-09 20:29:12",
       "warehouse": [
@@ -178,7 +179,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DGSTX260109-FPA263384142M",
@@ -188,9 +189,16 @@
           "avail_qty": 1,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 1
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 1
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DGSTX260109-FPA263384193L",
@@ -209,7 +217,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -245,7 +253,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250106-7102m",
@@ -264,7 +272,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250106-7102s",
@@ -283,7 +291,7 @@
               "qty": 4
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250106-7102xl",
@@ -302,7 +310,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250106-7102xxl",
@@ -321,7 +329,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -357,7 +365,7 @@
               "qty": 9
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250220-7002m",
@@ -376,7 +384,7 @@
               "qty": 11
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250220-7002s",
@@ -395,7 +403,7 @@
               "qty": 9
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250220-7002xl",
@@ -414,7 +422,7 @@
               "qty": 10
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250220-7002xxl",
@@ -433,7 +441,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -469,7 +477,7 @@
               "qty": 25
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7301M",
@@ -488,7 +496,7 @@
               "qty": 39
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7301S",
@@ -507,7 +515,7 @@
               "qty": 9
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7301XL",
@@ -526,7 +534,7 @@
               "qty": 14
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7301XXL",
@@ -545,7 +553,7 @@
               "qty": 9
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7302L",
@@ -564,7 +572,7 @@
               "qty": 32
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7302M",
@@ -583,7 +591,7 @@
               "qty": 46
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7302S",
@@ -602,7 +610,7 @@
               "qty": 13
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7302XL",
@@ -621,7 +629,7 @@
               "qty": 33
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7302XXL",
@@ -640,7 +648,7 @@
               "qty": 10
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -676,7 +684,7 @@
               "qty": 37
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7401M",
@@ -695,7 +703,7 @@
               "qty": 44
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7401S",
@@ -714,7 +722,7 @@
               "qty": 25
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7401XL",
@@ -733,7 +741,7 @@
               "qty": 35
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7401XXL",
@@ -752,7 +760,7 @@
               "qty": 10
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7402L",
@@ -771,7 +779,7 @@
               "qty": 20
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7402M",
@@ -790,7 +798,7 @@
               "qty": 46
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7402S",
@@ -809,7 +817,7 @@
               "qty": 29
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7402XL",
@@ -828,7 +836,7 @@
               "qty": 19
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS250515-7402XXL",
@@ -847,7 +855,7 @@
               "qty": 11
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -883,7 +891,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DS260429-2102M",
@@ -902,7 +910,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -929,9 +937,16 @@
           "avail_qty": 74,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 74
+          },
+          "bins": [
+            {
+              "bin": "Z-3-1-3",
+              "qty": 74
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB241016-7751M",
@@ -950,7 +965,7 @@
               "qty": 64
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB241016-7751XL",
@@ -969,7 +984,7 @@
               "qty": 19
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB241016-7751XXL",
@@ -988,7 +1003,7 @@
               "qty": 38
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -1020,15 +1035,11 @@
           },
           "bins": [
             {
-              "bin": "",
-              "qty": 1
-            },
-            {
               "bin": "Z-3-3-2",
               "qty": 76
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB241017-7151M",
@@ -1047,7 +1058,7 @@
               "qty": 86
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB241017-7151XL",
@@ -1066,7 +1077,7 @@
               "qty": 11
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB241017-7151XXL",
@@ -1085,7 +1096,7 @@
               "qty": 33
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -1121,7 +1132,7 @@
               "qty": 17
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB241210-7101M",
@@ -1140,7 +1151,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB241210-7101XL",
@@ -1159,7 +1170,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB241210-7101XS",
@@ -1178,7 +1189,7 @@
               "qty": 7
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB241210-7101XXL",
@@ -1197,7 +1208,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB241210-7102L",
@@ -1216,7 +1227,7 @@
               "qty": 17
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB241210-7102M",
@@ -1226,9 +1237,16 @@
           "avail_qty": 16,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 16
+          },
+          "bins": [
+            {
+              "bin": "Z-3-1-1",
+              "qty": 16
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB241210-7102S",
@@ -1247,7 +1265,7 @@
               "qty": 6
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB241210-7102XL",
@@ -1266,7 +1284,7 @@
               "qty": 7
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB241210-7102XS",
@@ -1285,7 +1303,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB241210-7102XXL",
@@ -1304,7 +1322,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -1340,7 +1358,7 @@
               "qty": 57
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB250618-7151M",
@@ -1359,7 +1377,7 @@
               "qty": 49
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB250618-7151XL",
@@ -1378,7 +1396,7 @@
               "qty": 41
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB250618-7151XXL",
@@ -1397,7 +1415,7 @@
               "qty": 26
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -1433,7 +1451,7 @@
               "qty": 63
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB250618-7251M",
@@ -1452,7 +1470,7 @@
               "qty": 46
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB250618-7251XL",
@@ -1471,7 +1489,7 @@
               "qty": 39
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSB250618-7251XXL",
@@ -1490,7 +1508,7 @@
               "qty": 33
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -1526,7 +1544,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSCK260717-3101S",
@@ -1545,7 +1563,7 @@
               "qty": 6
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -1581,7 +1599,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSCT260727-7222L",
@@ -1600,7 +1618,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -1636,7 +1654,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSCT260730-77164L",
@@ -1655,7 +1673,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -1691,7 +1709,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSCT260731-3105L",
@@ -1710,7 +1728,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -1746,7 +1764,7 @@
               "qty": 26
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSCT260731-3239L",
@@ -1765,7 +1783,7 @@
               "qty": 24
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSCT260731-3239M",
@@ -1784,7 +1802,7 @@
               "qty": 81
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSCT260731-3239XL",
@@ -1803,7 +1821,7 @@
               "qty": 12
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -1839,7 +1857,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DSCT260731-70162L",
@@ -1858,7 +1876,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -1867,7 +1885,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260921/0606EFEC4A9A415EA82BF99168D3F39B.png?name=9aad926c-2844-43ac-b425-044d874fcc36",
-      "salesperson": "",
+      "salesperson": "刘晓霞",
       "io_date": "2026-10-13",
       "created": "2026-09-21 17:30:30",
       "warehouse": [
@@ -1894,7 +1912,7 @@
               "qty": 4
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZ10261W2605XL",
@@ -1913,7 +1931,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -1922,7 +1940,7 @@
       "name": "定制",
       "labels": null,
       "pic": null,
-      "salesperson": "李秋玲",
+      "salesperson": "张玉珠",
       "io_date": "",
       "created": "2025-06-11 01:16:52",
       "warehouse": [
@@ -1949,7 +1967,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -1985,7 +2003,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -1994,7 +2012,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261010/3D567D7F081740568170058D21C7A3D2.png?name=9356f52f-b3b9-4b0c-b053-5630fde39262",
-      "salesperson": "不如不睡",
+      "salesperson": "邓正瑶",
       "io_date": "2026-11-07",
       "created": "2026-10-10 16:28:23",
       "warehouse": [
@@ -2021,7 +2039,7 @@
               "qty": 25
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZ5242W2302M",
@@ -2040,7 +2058,7 @@
               "qty": 22
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZ5242W2302S",
@@ -2059,7 +2077,7 @@
               "qty": 13
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZ5242W2302XL",
@@ -2078,7 +2096,7 @@
               "qty": 18
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZ5242W2302XXL",
@@ -2097,7 +2115,7 @@
               "qty": 13
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZ5242W2302XXXL",
@@ -2116,7 +2134,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -2152,7 +2170,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZ5488W25753XXL",
@@ -2171,7 +2189,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZ5488W25756L",
@@ -2190,7 +2208,7 @@
               "qty": 4
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZ5488W25756M",
@@ -2209,7 +2227,7 @@
               "qty": 4
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZ5488W25756XL",
@@ -2228,7 +2246,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -2237,7 +2255,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://cbu01.alicdn.com/img/ibank/O1CN01Abqdnm6B96D2vH2e_!!2218361719142-0-cib.jpg",
-      "salesperson": "",
+      "salesperson": "张玉珠",
       "io_date": "2026-12-05",
       "created": "2026-11-09 14:51:21",
       "warehouse": [
@@ -2264,7 +2282,7 @@
               "qty": 50
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZ5703W26273M",
@@ -2283,7 +2301,7 @@
               "qty": 50
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZ5703W26273S",
@@ -2302,7 +2320,7 @@
               "qty": 20
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZ5703W26273XL",
@@ -2321,7 +2339,7 @@
               "qty": 50
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZ5703W26273XXL",
@@ -2340,7 +2358,7 @@
               "qty": 30
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -2376,7 +2394,7 @@
               "qty": 4
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZBX260518-16857M",
@@ -2395,7 +2413,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -2431,7 +2449,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -2440,7 +2458,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260821/DAE82A15CAFB4821B05DCAF1BFFDAD18.png?name=15272667-feb2-4d50-a6ae-72cc349e8d05",
-      "salesperson": "汉娜Hannah🎈",
+      "salesperson": "莫紫珊",
       "io_date": "2026-10-23",
       "created": "2026-08-21 19:13:10",
       "warehouse": [
@@ -2460,7 +2478,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCK260626-33-2193L",
@@ -2472,7 +2490,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCK260626-33-2193M",
@@ -2491,7 +2509,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCK260626-33-2193S",
@@ -2503,7 +2521,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCK260626-33-2193XL",
@@ -2515,7 +2533,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCK260626-33-2193XS",
@@ -2527,7 +2545,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCK260626-33-2193XXL",
@@ -2539,7 +2557,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCK260626-33-2193XXS",
@@ -2551,7 +2569,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCK260626-33-2763XL",
@@ -2563,7 +2581,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCK260626-33-276L",
@@ -2575,7 +2593,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCK260626-33-276M",
@@ -2587,7 +2605,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCK260626-33-276S",
@@ -2599,7 +2617,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCK260626-33-276XL",
@@ -2611,7 +2629,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCK260626-33-276XS",
@@ -2623,7 +2641,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCK260626-33-276XXL",
@@ -2635,7 +2653,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCK260626-33-276XXS",
@@ -2647,7 +2665,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -2683,7 +2701,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -2719,7 +2737,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT251208-32709S",
@@ -2738,7 +2756,7 @@
               "qty": 13
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT251208-32709XL",
@@ -2757,7 +2775,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT251208-32709XS",
@@ -2776,7 +2794,7 @@
               "qty": 9
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT251208-32709XXL",
@@ -2795,7 +2813,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT251208-32709XXXL",
@@ -2814,7 +2832,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -2850,7 +2868,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -2859,7 +2877,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260915/78E1FEEDB6E746889E230F6FA6533E2F.png?name=007bbe1d-3eab-44b6-8456-3b64c18d1346",
-      "salesperson": "",
+      "salesperson": "彭培强",
       "io_date": "2026-12-04",
       "created": "2026-09-15 17:26:02",
       "warehouse": [
@@ -2886,7 +2904,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -2895,7 +2913,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260928/40C6E6B4F0CD4DAAAA2526CE4FD9CDA1.png?name=a6943b91-ac77-49bf-a164-8420bc1f536f",
-      "salesperson": "",
+      "salesperson": "彭培强",
       "io_date": "2026-12-04",
       "created": "2026-09-28 14:01:22",
       "warehouse": [
@@ -2922,7 +2940,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT260730-FPA26381102M",
@@ -2941,7 +2959,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -2950,7 +2968,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261027/A35E226054F14951B4534AD862B7A7AD.png?name=b22397e0-8c67-42af-8fda-93d4dcd9a63b",
-      "salesperson": "",
+      "salesperson": "罗伟仪",
       "io_date": "2026-11-17",
       "created": "2026-10-27 16:37:57",
       "warehouse": [
@@ -2977,7 +2995,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -2986,133 +3004,205 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261116/079D23D464B449D392B853047ACBA582.png?name=f2969a1a-3513-475d-8322-82c56c9bd12f",
-      "salesperson": "",
+      "salesperson": "刘江滔",
       "io_date": "",
       "created": "2026-11-16 11:48:25",
-      "warehouse": [],
+      "warehouse": [
+        "广州市捷展贸易有限公司"
+      ],
       "age_days": 28,
       "total_qty": 1152,
-      "total_lock": 0,
+      "total_lock": 1152,
       "skus": [
         {
           "sku_id": "DZCT260924-43582XL",
           "color": "花灰白",
           "size": "2XL",
           "qty": 35,
-          "avail_qty": 35,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 35,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 35
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 35
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT260924-4358L",
           "color": "花灰白",
           "size": "L",
           "qty": 108,
-          "avail_qty": 108,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 108,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 108
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 108
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT260924-4358M",
           "color": "花灰白",
           "size": "M",
           "qty": 156,
-          "avail_qty": 156,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 156,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 156
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 156
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT260924-4358S",
           "color": "花灰白",
           "size": "S",
           "qty": 157,
-          "avail_qty": 157,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 157,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 157
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 157
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT260924-4358XL",
           "color": "花灰白",
           "size": "XL",
           "qty": 79,
-          "avail_qty": 79,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 79,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 79
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 79
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT260924-439092XL",
           "color": "白花灰",
           "size": "2XL",
           "qty": 41,
-          "avail_qty": 41,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 41,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 41
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 41
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT260924-43909L",
           "color": "白花灰",
           "size": "L",
           "qty": 111,
-          "avail_qty": 111,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 111,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 111
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 111
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT260924-43909M",
           "color": "白花灰",
           "size": "M",
           "qty": 191,
-          "avail_qty": 191,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 191,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 191
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 191
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT260924-43909S",
           "color": "白花灰",
           "size": "S",
           "qty": 192,
-          "avail_qty": 192,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 192,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 192
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 192
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT260924-43909XL",
           "color": "白花灰",
           "size": "XL",
           "qty": 82,
-          "avail_qty": 82,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 82,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 82
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 82
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -3121,73 +3211,110 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261116/DF98EF7171C04BD9AD41ABE861C2A833.png?name=f89268c4-5c87-4f3b-aaef-56c5cc3d72d2",
-      "salesperson": "",
+      "salesperson": "刘江滔",
       "io_date": "",
       "created": "2026-11-16 11:48:25",
-      "warehouse": [],
+      "warehouse": [
+        "广州市捷展贸易有限公司"
+      ],
       "age_days": 28,
       "total_qty": 249,
-      "total_lock": 0,
+      "total_lock": 249,
       "skus": [
         {
           "sku_id": "DZCT261014-701932XL",
           "color": "活性黑",
           "size": "2XL",
           "qty": 20,
-          "avail_qty": 20,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 20,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 20
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 20
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT261014-70193L",
           "color": "活性黑",
           "size": "L",
           "qty": 50,
-          "avail_qty": 50,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 50,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 50
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 50
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT261014-70193M",
           "color": "活性黑",
           "size": "M",
           "qty": 74,
-          "avail_qty": 74,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 74,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 74
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 74
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT261014-70193S",
           "color": "活性黑",
           "size": "S",
           "qty": 76,
-          "avail_qty": 76,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 76,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 76
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 76
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT261014-70193XL",
           "color": "活性黑",
           "size": "XL",
           "qty": 29,
-          "avail_qty": 29,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 29,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 29
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 29
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -3196,73 +3323,110 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261116/8A62DA4DFFA742A59CE18D753EF7FCDD.png?name=954073ca-78b8-46e9-968b-ac109a09fee3",
-      "salesperson": "",
+      "salesperson": "刘江滔",
       "io_date": "",
       "created": "2026-11-16 11:48:25",
-      "warehouse": [],
+      "warehouse": [
+        "广州市捷展贸易有限公司"
+      ],
       "age_days": 28,
       "total_qty": 364,
-      "total_lock": 0,
+      "total_lock": 364,
       "skus": [
         {
           "sku_id": "DZCT261022-701932XL",
           "color": "活性黑",
           "size": "2XL",
           "qty": 24,
-          "avail_qty": 24,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 24,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 24
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 24
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT261022-70193L",
           "color": "活性黑",
           "size": "L",
           "qty": 68,
-          "avail_qty": 68,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 68,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 68
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 68
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT261022-70193M",
           "color": "活性黑",
           "size": "M",
           "qty": 114,
-          "avail_qty": 114,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 114,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 114
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 114
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT261022-70193S",
           "color": "活性黑",
           "size": "S",
           "qty": 115,
-          "avail_qty": 115,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 115,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 115
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 115
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT261022-70193XL",
           "color": "活性黑",
           "size": "XL",
           "qty": 43,
-          "avail_qty": 43,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 43,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 43
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 43
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -3271,10 +3435,12 @@
       "name": "定制",
       "labels": "冰块棉",
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261113/049102CF9FC44A5DB3824872AEC9A37E.png?name=f4d05da9-0fb8-475f-80f5-7bf6b87dbcfb",
-      "salesperson": "",
+      "salesperson": "彭培强",
       "io_date": "",
       "created": "2026-11-13 19:30:24",
-      "warehouse": [],
+      "warehouse": [
+        "广州市捷展贸易有限公司"
+      ],
       "age_days": 31,
       "total_qty": 2,
       "total_lock": 0,
@@ -3287,9 +3453,16 @@
           "avail_qty": 1,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 1
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 1
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZCT261109-7105XL",
@@ -3299,9 +3472,16 @@
           "avail_qty": 1,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 1
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 1
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -3310,7 +3490,7 @@
       "name": "定制",
       "labels": "COOLMAX",
       "pic": null,
-      "salesperson": "柏林15622764926",
+      "salesperson": "彭培强",
       "io_date": "2026-12-04",
       "created": "2025-05-17 10:44:12",
       "warehouse": [
@@ -3337,7 +3517,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -3373,7 +3553,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZFF20251101-42756M",
@@ -3392,7 +3572,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -3428,7 +3608,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -3464,7 +3644,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -3473,10 +3653,12 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20251023/4F69153143574A71A6C3521646A3D909.jpeg?name=8efdb9f3-afa3-412d-a592-b20671753ad0",
-      "salesperson": "",
+      "salesperson": "彭培强",
       "io_date": "",
       "created": "2024-08-26 11:17:50",
-      "warehouse": [],
+      "warehouse": [
+        "广州市捷展贸易有限公司"
+      ],
       "age_days": 840,
       "total_qty": 765,
       "total_lock": 312,
@@ -3489,9 +3671,16 @@
           "avail_qty": 11,
           "order_lock": 18,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 29
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 29
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZKZ240717-70101L",
@@ -3501,9 +3690,16 @@
           "avail_qty": 37,
           "order_lock": 62,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 99
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 99
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZKZ240717-70101M",
@@ -3513,9 +3709,16 @@
           "avail_qty": 11,
           "order_lock": 23,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 34
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 34
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZKZ240717-70101S",
@@ -3525,9 +3728,16 @@
           "avail_qty": 9,
           "order_lock": 121,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 130
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 130
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZKZ240717-70101XL",
@@ -3537,9 +3747,16 @@
           "avail_qty": 15,
           "order_lock": 86,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 101
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 101
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZKZ240717-70139L",
@@ -3549,9 +3766,16 @@
           "avail_qty": 0,
           "order_lock": 1,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 1
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 1
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZKZ240717-70139M",
@@ -3561,9 +3785,16 @@
           "avail_qty": 0,
           "order_lock": 1,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 1
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 1
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZKZ240717-70139XL",
@@ -3573,9 +3804,16 @@
           "avail_qty": 10,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 10
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 10
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZKZ240717-7018512XL",
@@ -3585,9 +3823,16 @@
           "avail_qty": 32,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 32
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 32
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZKZ240717-701851L",
@@ -3597,9 +3842,16 @@
           "avail_qty": 93,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 93
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 93
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZKZ240717-701851M",
@@ -3609,9 +3861,16 @@
           "avail_qty": 101,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 101
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 101
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZKZ240717-701851S",
@@ -3621,9 +3880,16 @@
           "avail_qty": 41,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 41
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 41
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZKZ240717-701851XL",
@@ -3633,9 +3899,16 @@
           "avail_qty": 93,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 93
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 93
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -3671,7 +3944,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZKZ251226-3402M",
@@ -3690,7 +3963,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZKZ251226-3402XXXL",
@@ -3709,7 +3982,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZKZ251226-34232XXL",
@@ -3728,7 +4001,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -3764,7 +4037,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZKZ251226-3502M",
@@ -3783,7 +4056,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZKZ251226-3502XXL",
@@ -3802,7 +4075,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -3838,7 +4111,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -3874,7 +4147,7 @@
               "qty": 127
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -3883,7 +4156,7 @@
       "name": "定制",
       "labels": "半成品",
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260928/44C0356654DD47AEAAECF1C6FBF2395F.jpg?name=24f4c2f2dbb66512810c25b8c93dabcd_20d3fc_DZTX240401-34.jpg",
-      "salesperson": "骆铭卓",
+      "salesperson": "刘佳文",
       "io_date": "",
       "created": "2024-04-03 21:09:53",
       "warehouse": [
@@ -3910,7 +4183,7 @@
               "qty": 11
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -3946,7 +4219,7 @@
               "qty": 6
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240901-72193XL",
@@ -3965,7 +4238,7 @@
               "qty": 13
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240901-72193XXL",
@@ -3984,7 +4257,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240901-72287L",
@@ -4003,7 +4276,7 @@
               "qty": 11
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240901-72287M",
@@ -4022,7 +4295,7 @@
               "qty": 4
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240901-72287S",
@@ -4041,7 +4314,7 @@
               "qty": 35
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240901-72287XL",
@@ -4060,7 +4333,7 @@
               "qty": 11
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240901-72287XXL",
@@ -4079,7 +4352,7 @@
               "qty": 9
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240901-7245L",
@@ -4098,7 +4371,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240901-7245M",
@@ -4117,7 +4390,7 @@
               "qty": 26
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240901-7245S",
@@ -4136,7 +4409,7 @@
               "qty": 7
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240901-7245XL",
@@ -4155,7 +4428,7 @@
               "qty": 15
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240901-7245XXL",
@@ -4174,7 +4447,7 @@
               "qty": 7
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240901-7297L",
@@ -4193,7 +4466,7 @@
               "qty": 7
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240901-7297M",
@@ -4212,7 +4485,7 @@
               "qty": 22
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240901-7297S",
@@ -4231,7 +4504,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240901-7297XL",
@@ -4250,7 +4523,7 @@
               "qty": 11
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240901-7297XXL",
@@ -4269,7 +4542,7 @@
               "qty": 6
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -4305,7 +4578,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240914-70142M",
@@ -4324,7 +4597,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240914-70142S",
@@ -4343,7 +4616,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240914-70170L",
@@ -4362,7 +4635,7 @@
               "qty": 17
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240914-70170M",
@@ -4381,7 +4654,7 @@
               "qty": 18
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240914-70170S",
@@ -4400,7 +4673,7 @@
               "qty": 16
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240914-70170XL",
@@ -4419,7 +4692,7 @@
               "qty": 18
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240914-70193M",
@@ -4438,7 +4711,7 @@
               "qty": 18
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240914-70193S",
@@ -4457,7 +4730,7 @@
               "qty": 17
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240914-7039L",
@@ -4476,7 +4749,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240914-7039M",
@@ -4495,7 +4768,7 @@
               "qty": 14
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240914-7039S",
@@ -4514,7 +4787,7 @@
               "qty": 14
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240914-7039XL",
@@ -4533,7 +4806,7 @@
               "qty": 7
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240914-70618L",
@@ -4552,7 +4825,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240914-70618M",
@@ -4571,7 +4844,7 @@
               "qty": 28
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240914-70618S",
@@ -4590,7 +4863,7 @@
               "qty": 27
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX240914-70618XL",
@@ -4609,7 +4882,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -4645,7 +4918,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX250310-72193XS",
@@ -4664,7 +4937,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -4700,7 +4973,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX250317-74170M",
@@ -4719,7 +4992,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX250317-74170S",
@@ -4738,7 +5011,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX250317-74170XL",
@@ -4757,7 +5030,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX250317-74193L",
@@ -4776,7 +5049,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX250317-74193S",
@@ -4795,7 +5068,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -4831,7 +5104,7 @@
               "qty": 17
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -4867,7 +5140,7 @@
               "qty": 4
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX250415-72407S",
@@ -4886,7 +5159,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX250415-72641L",
@@ -4905,7 +5178,7 @@
               "qty": 10
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX250415-72641M",
@@ -4924,7 +5197,7 @@
               "qty": 12
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX250415-72641S",
@@ -4943,7 +5216,7 @@
               "qty": 12
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -4979,7 +5252,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX250418-39642M",
@@ -4998,7 +5271,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX250418-39642S",
@@ -5017,7 +5290,7 @@
               "qty": 6
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -5044,9 +5317,16 @@
           "avail_qty": 4,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 4
+          },
+          "bins": [
+            {
+              "bin": "F-01-2-1",
+              "qty": 4
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX250418-390642M",
@@ -5065,7 +5345,7 @@
               "qty": 6
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX250418-390642S",
@@ -5084,7 +5364,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -5120,7 +5400,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX250521-7115M",
@@ -5139,7 +5419,7 @@
               "qty": 6
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX250521-7115S",
@@ -5158,7 +5438,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX250521-71407L",
@@ -5177,7 +5457,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -5213,7 +5493,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX251226-37856XXL",
@@ -5232,7 +5512,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX251226-37856XXXL",
@@ -5251,7 +5531,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -5263,7 +5543,9 @@
       "salesperson": "冯佩珊",
       "io_date": "",
       "created": "2026-03-17 16:18:46",
-      "warehouse": [],
+      "warehouse": [
+        "佛创门店仓"
+      ],
       "age_days": 272,
       "total_qty": 1,
       "total_lock": 0,
@@ -5276,9 +5558,11 @@
           "avail_qty": 1,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
+          "wh_detail": {
+            "佛创门店仓": 1
+          },
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -5314,7 +5598,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260108-30247M",
@@ -5333,7 +5617,7 @@
               "qty": 4
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260108-30247S",
@@ -5352,7 +5636,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260108-30247XL",
@@ -5371,7 +5655,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260108-30247XXL",
@@ -5390,7 +5674,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260108-30859XL",
@@ -5409,7 +5693,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -5445,7 +5729,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260108-31247M",
@@ -5468,7 +5752,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260108-31247S",
@@ -5487,7 +5771,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260108-31247XL",
@@ -5506,7 +5790,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260108-31247XXL",
@@ -5525,7 +5809,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -5561,7 +5845,7 @@
               "qty": 9
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260114-61193XS",
@@ -5580,7 +5864,7 @@
               "qty": 21
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -5616,7 +5900,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -5652,7 +5936,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -5688,7 +5972,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260511-71002XL",
@@ -5707,7 +5991,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260511-710126M",
@@ -5726,7 +6010,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260511-710126S",
@@ -5745,7 +6029,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260511-710126XS",
@@ -5764,7 +6048,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -5800,7 +6084,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -5836,7 +6120,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -5872,7 +6156,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -5908,7 +6192,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -5917,7 +6201,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260922/983DCE5B3F224A98BB8FE257F31C8672.jpeg?name=b4e7fa72-5aef-4568-807b-190f2bb507cb",
-      "salesperson": "",
+      "salesperson": "莫紫珊",
       "io_date": "2026-11-16",
       "created": "2026-09-22 18:49:19",
       "warehouse": [
@@ -5937,7 +6221,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260609-33023XL",
@@ -5949,7 +6233,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260609-3302L",
@@ -5961,7 +6245,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260609-3302M",
@@ -5973,7 +6257,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260609-3302S",
@@ -5985,7 +6269,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260609-3302XL",
@@ -5997,7 +6281,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260609-33222XL",
@@ -6016,7 +6300,7 @@
               "qty": 7
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260609-3322L",
@@ -6035,7 +6319,7 @@
               "qty": 11
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260609-3322M",
@@ -6054,7 +6338,7 @@
               "qty": 12
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260609-3322S",
@@ -6073,7 +6357,7 @@
               "qty": 7
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260609-3322XL",
@@ -6092,7 +6376,7 @@
               "qty": 12
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -6128,7 +6412,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260627-13857XL",
@@ -6147,7 +6431,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -6183,7 +6467,7 @@
               "qty": 66
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260702-7102M",
@@ -6202,7 +6486,7 @@
               "qty": 83
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260702-7102S",
@@ -6221,7 +6505,7 @@
               "qty": 33
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260702-7102XL",
@@ -6240,7 +6524,7 @@
               "qty": 32
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -6276,7 +6560,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -6312,7 +6596,7 @@
               "qty": 41
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-3213M",
@@ -6331,7 +6615,7 @@
               "qty": 103
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-3213S",
@@ -6350,7 +6634,7 @@
               "qty": 102
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-3213XL",
@@ -6369,7 +6653,7 @@
               "qty": 52
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-3213XXL",
@@ -6388,7 +6672,7 @@
               "qty": 30
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-32142L",
@@ -6407,7 +6691,7 @@
               "qty": 82
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-32142M",
@@ -6426,7 +6710,7 @@
               "qty": 132
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-32142S",
@@ -6445,7 +6729,7 @@
               "qty": 135
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-32142XL",
@@ -6464,7 +6748,7 @@
               "qty": 54
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-32142XXL",
@@ -6483,7 +6767,7 @@
               "qty": 34
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-32193L",
@@ -6502,7 +6786,7 @@
               "qty": 84
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-32193M",
@@ -6521,7 +6805,7 @@
               "qty": 134
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-32193S",
@@ -6540,7 +6824,7 @@
               "qty": 135
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-32193XL",
@@ -6559,7 +6843,7 @@
               "qty": 54
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-32193XXL",
@@ -6578,7 +6862,7 @@
               "qty": 32
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-3238L",
@@ -6597,7 +6881,7 @@
               "qty": 84
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-3238M",
@@ -6616,7 +6900,7 @@
               "qty": 136
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-3238S",
@@ -6635,7 +6919,7 @@
               "qty": 135
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-3238XL",
@@ -6654,7 +6938,7 @@
               "qty": 54
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-3238XXL",
@@ -6673,7 +6957,7 @@
               "qty": 32
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-3240L",
@@ -6692,7 +6976,7 @@
               "qty": 42
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-3240M",
@@ -6711,7 +6995,7 @@
               "qty": 104
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-3240S",
@@ -6730,7 +7014,7 @@
               "qty": 102
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-3240XL",
@@ -6749,7 +7033,7 @@
               "qty": 54
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-3240XXL",
@@ -6768,7 +7052,7 @@
               "qty": 31
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-3297XL",
@@ -6787,7 +7071,7 @@
               "qty": 54
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260714-3297XXL",
@@ -6806,7 +7090,7 @@
               "qty": 31
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -6815,7 +7099,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261012/B3F444D1C3FB4790BCDF8D6F367C1373.png?name=10949c2a-8dd3-43cf-874d-30a5869f0988",
-      "salesperson": "小小小玉",
+      "salesperson": "张玉珠",
       "io_date": "2026-11-20",
       "created": "2026-10-12 14:42:04",
       "warehouse": [
@@ -6842,7 +7126,7 @@
               "qty": 24
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260722-32-102M",
@@ -6861,7 +7145,7 @@
               "qty": 28
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260722-32-102S",
@@ -6880,7 +7164,7 @@
               "qty": 11
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260722-32-102XL",
@@ -6899,7 +7183,7 @@
               "qty": 28
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260722-32-102XXL",
@@ -6918,7 +7202,7 @@
               "qty": 14
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260722-32-102XXXL",
@@ -6937,7 +7221,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260722-32-1218L",
@@ -6956,7 +7240,7 @@
               "qty": 39
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260722-32-1218M",
@@ -6975,7 +7259,7 @@
               "qty": 39
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260722-32-1218S",
@@ -6994,7 +7278,7 @@
               "qty": 17
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260722-32-1218XL",
@@ -7013,7 +7297,7 @@
               "qty": 27
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260722-32-1218XXL",
@@ -7032,7 +7316,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -7044,7 +7328,9 @@
       "salesperson": "刘胜楠",
       "io_date": "2026-12-07",
       "created": "2026-11-02 18:52:46",
-      "warehouse": [],
+      "warehouse": [
+        "广州市捷展贸易有限公司"
+      ],
       "age_days": 42,
       "total_qty": 28,
       "total_lock": 0,
@@ -7057,9 +7343,16 @@
           "avail_qty": 1,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 1
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 1
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260729-3444L",
@@ -7069,9 +7362,16 @@
           "avail_qty": 3,
           "order_lock": 0,
           "io_date": "2026-12-07",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 3
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 3
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260729-3444M",
@@ -7081,9 +7381,16 @@
           "avail_qty": 5,
           "order_lock": 0,
           "io_date": "2026-12-07",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 5
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 5
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260729-3444S",
@@ -7093,9 +7400,16 @@
           "avail_qty": 3,
           "order_lock": 0,
           "io_date": "2026-12-07",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 3
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 3
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260729-3444XL",
@@ -7105,9 +7419,16 @@
           "avail_qty": 1,
           "order_lock": 0,
           "io_date": "2026-12-07",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 1
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 1
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260729-3444XS",
@@ -7117,9 +7438,16 @@
           "avail_qty": 1,
           "order_lock": 0,
           "io_date": "2026-12-07",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 1
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 1
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260729-34482XL",
@@ -7129,9 +7457,16 @@
           "avail_qty": 1,
           "order_lock": 0,
           "io_date": "2026-12-07",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 1
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 1
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260729-3448L",
@@ -7141,9 +7476,16 @@
           "avail_qty": 3,
           "order_lock": 0,
           "io_date": "2026-12-07",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 3
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 3
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260729-3448M",
@@ -7153,9 +7495,16 @@
           "avail_qty": 5,
           "order_lock": 0,
           "io_date": "2026-12-07",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 5
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 5
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260729-3448S",
@@ -7165,9 +7514,16 @@
           "avail_qty": 3,
           "order_lock": 0,
           "io_date": "2026-12-07",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 3
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 3
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260729-3448XL",
@@ -7177,9 +7533,16 @@
           "avail_qty": 1,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 1
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 1
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260729-3448XS",
@@ -7189,9 +7552,16 @@
           "avail_qty": 1,
           "order_lock": 0,
           "io_date": "2026-12-07",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 1
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 1
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -7227,7 +7597,7 @@
               "qty": 10
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260731-1302XL",
@@ -7246,7 +7616,7 @@
               "qty": 10
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -7282,7 +7652,7 @@
               "qty": 4
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -7318,7 +7688,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260819-411643XL",
@@ -7337,7 +7707,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -7346,7 +7716,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260824/332C3D7F239B43EFAFFFA0BE668C2583.jpeg?name=b7ad6afd-7e5a-4440-b013-f36e950db8ae",
-      "salesperson": "",
+      "salesperson": "周乐",
       "io_date": "2026-12-10",
       "created": "2026-08-31 15:57:34",
       "warehouse": [
@@ -7373,7 +7743,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260819-42142XL",
@@ -7392,7 +7762,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -7401,7 +7771,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261028/C22936EC804A4CCCA6EA911AE6D25D12.png?name=e6c1717d-bcad-4f92-811b-d578f1bb00d8",
-      "salesperson": "",
+      "salesperson": "朱雪榕",
       "io_date": "2026-11-17",
       "created": "2026-10-28 16:58:23",
       "warehouse": [
@@ -7428,7 +7798,7 @@
               "qty": 20
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260820-34100M",
@@ -7447,7 +7817,7 @@
               "qty": 13
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260820-34100S",
@@ -7466,7 +7836,7 @@
               "qty": 6
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260820-34100XL",
@@ -7485,7 +7855,7 @@
               "qty": 24
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260820-34193L",
@@ -7504,7 +7874,7 @@
               "qty": 22
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260820-34193M",
@@ -7523,7 +7893,7 @@
               "qty": 12
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260820-34193S",
@@ -7542,7 +7912,7 @@
               "qty": 6
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260820-34193XL",
@@ -7561,7 +7931,7 @@
               "qty": 24
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260820-34616L",
@@ -7580,7 +7950,7 @@
               "qty": 24
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260820-34616M",
@@ -7599,7 +7969,7 @@
               "qty": 15
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260820-34616S",
@@ -7618,7 +7988,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260820-34616XL",
@@ -7637,7 +8007,7 @@
               "qty": 28
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -7673,7 +8043,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260901-4102M",
@@ -7692,7 +8062,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260901-4102S",
@@ -7711,7 +8081,7 @@
               "qty": 13
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260901-4102XL",
@@ -7730,7 +8100,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260901-41142L",
@@ -7749,7 +8119,7 @@
               "qty": 4
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260901-41142M",
@@ -7768,7 +8138,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260901-41142S",
@@ -7787,7 +8157,7 @@
               "qty": 7
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260901-41142XL",
@@ -7806,7 +8176,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -7815,7 +8185,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261028/EDDB1AE5A91349C8A8EB6EFBE5FD88AD.png?name=794e3749-bbc0-489f-beec-40ebb28b470e",
-      "salesperson": "",
+      "salesperson": "刘晓霞",
       "io_date": "2026-11-19",
       "created": "2026-10-28 16:58:23",
       "warehouse": [
@@ -7842,7 +8212,7 @@
               "qty": 4
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260918-1101L",
@@ -7861,7 +8231,7 @@
               "qty": 30
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260918-1101M",
@@ -7880,7 +8250,7 @@
               "qty": 51
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260918-1101S",
@@ -7899,7 +8269,7 @@
               "qty": 39
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260918-1101XL",
@@ -7918,7 +8288,7 @@
               "qty": 12
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -7927,73 +8297,110 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261023/812801B4610645E89F0293A2ACE7CB6C.jpeg?name=24255183-96d1-40b2-989e-c37759ef31e0",
-      "salesperson": "",
+      "salesperson": "刘江滔",
       "io_date": "",
       "created": "2026-11-25 16:20:38",
-      "warehouse": [],
+      "warehouse": [
+        "广州市捷展贸易有限公司"
+      ],
       "age_days": 19,
       "total_qty": 226,
-      "total_lock": 0,
+      "total_lock": 225,
       "skus": [
         {
           "sku_id": "DZTX260924-4402L",
           "color": "黑色",
           "size": "L",
           "qty": 45,
-          "avail_qty": 45,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 45,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 45
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 45
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260924-4402M",
           "color": "黑色",
           "size": "M",
           "qty": 69,
-          "avail_qty": 69,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 69,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 69
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 69
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260924-4402S",
           "color": "黑色",
           "size": "S",
           "qty": 55,
-          "avail_qty": 55,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 55,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 55
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 55
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260924-4402XL",
           "color": "黑色",
           "size": "XL",
           "qty": 35,
-          "avail_qty": 35,
-          "order_lock": 0,
+          "avail_qty": 1,
+          "order_lock": 34,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 35
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 35
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX260924-4402XXL",
           "color": "黑色",
           "size": "XXL",
           "qty": 22,
-          "avail_qty": 22,
-          "order_lock": 0,
+          "avail_qty": 0,
+          "order_lock": 22,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 22
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 22
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -8002,73 +8409,73 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261110/10F927A78B4D49D1B17039570AF66392.png?name=d485b8de-bd76-4b7d-8c61-52355bf4dabd",
-      "salesperson": "",
+      "salesperson": "罗伟仪",
       "io_date": "",
       "created": "2026-11-10 18:37:58",
       "warehouse": [],
       "age_days": 34,
-      "total_qty": 121,
+      "total_qty": 0,
       "total_lock": 0,
       "skus": [
         {
           "sku_id": "DZTX261021-73142L",
           "color": "米白",
           "size": "L",
-          "qty": 35,
-          "avail_qty": 35,
+          "qty": 0,
+          "avail_qty": 0,
           "order_lock": 0,
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX261021-73142M",
           "color": "米白",
           "size": "M",
-          "qty": 36,
-          "avail_qty": 36,
+          "qty": 0,
+          "avail_qty": 0,
           "order_lock": 0,
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX261021-73142S",
           "color": "米白",
           "size": "S",
-          "qty": 32,
-          "avail_qty": 32,
+          "qty": 0,
+          "avail_qty": 0,
           "order_lock": 0,
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX261021-73142XL",
           "color": "米白",
           "size": "XL",
-          "qty": 9,
-          "avail_qty": 9,
+          "qty": 0,
+          "avail_qty": 0,
           "order_lock": 0,
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX261021-73142XS",
           "color": "米白",
           "size": "XS",
-          "qty": 9,
-          "avail_qty": 9,
+          "qty": 0,
+          "avail_qty": 0,
           "order_lock": 0,
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -8077,73 +8484,73 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261110/350E314B050B454989B06B62D9F0D525.png?name=2a69a0ff-1ebd-449a-8597-d3db2fc7b659",
-      "salesperson": "",
+      "salesperson": "罗伟仪",
       "io_date": "",
       "created": "2026-11-10 18:37:58",
       "warehouse": [],
       "age_days": 34,
-      "total_qty": 123,
+      "total_qty": 0,
       "total_lock": 0,
       "skus": [
         {
           "sku_id": "DZTX261021-7422L",
           "color": "蓝色",
           "size": "L",
-          "qty": 35,
-          "avail_qty": 35,
+          "qty": 0,
+          "avail_qty": 0,
           "order_lock": 0,
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX261021-7422M",
           "color": "蓝色",
           "size": "M",
-          "qty": 37,
-          "avail_qty": 37,
+          "qty": 0,
+          "avail_qty": 0,
           "order_lock": 0,
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX261021-7422S",
           "color": "蓝色",
           "size": "S",
-          "qty": 31,
-          "avail_qty": 31,
+          "qty": 0,
+          "avail_qty": 0,
           "order_lock": 0,
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX261021-7422XL",
           "color": "蓝色",
           "size": "XL",
-          "qty": 10,
-          "avail_qty": 10,
+          "qty": 0,
+          "avail_qty": 0,
           "order_lock": 0,
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZTX261021-7422XS",
           "color": "蓝色",
           "size": "XS",
-          "qty": 10,
-          "avail_qty": 10,
+          "qty": 0,
+          "avail_qty": 0,
           "order_lock": 0,
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -8179,7 +8586,7 @@
               "qty": 7
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -8188,10 +8595,12 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20250929/D9CBDC5A9A594C06AA787E114BF3E9D6.jpeg?name=426903d5-13ce-4d71-bbce-b387a70a64da",
-      "salesperson": "",
+      "salesperson": "彭培强",
       "io_date": "",
       "created": "2025-09-29 17:36:44",
-      "warehouse": [],
+      "warehouse": [
+        "广州市捷展贸易有限公司"
+      ],
       "age_days": 441,
       "total_qty": 5,
       "total_lock": 0,
@@ -8204,9 +8613,16 @@
           "avail_qty": 1,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 1
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 1
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT250830-FPA25308805L",
@@ -8216,9 +8632,16 @@
           "avail_qty": 2,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 2
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 2
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT250830-FPA25308805M",
@@ -8228,9 +8651,16 @@
           "avail_qty": 1,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 1
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 1
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT250830-FPA25308805XL",
@@ -8240,9 +8670,16 @@
           "avail_qty": 1,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 1
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 1
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -8251,10 +8688,12 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20250929/5FB59563F25B42019911A23B39A662B5.jpeg?name=472b99cb-3b76-4583-9a11-b789524f92d9",
-      "salesperson": "",
+      "salesperson": "彭培强",
       "io_date": "",
       "created": "2025-09-29 17:39:35",
-      "warehouse": [],
+      "warehouse": [
+        "广州市捷展贸易有限公司"
+      ],
       "age_days": 441,
       "total_qty": 2,
       "total_lock": 0,
@@ -8267,9 +8706,16 @@
           "avail_qty": 1,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 1
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 1
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT250830-FPA25308902M",
@@ -8279,9 +8725,16 @@
           "avail_qty": 1,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 1
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 1
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -8290,7 +8743,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260914/317CFA4403294AC691447ADF96964883.png?name=6df0b14a-9ebc-4445-b91d-1b24926865e3",
-      "salesperson": "",
+      "salesperson": "彭培强",
       "io_date": "2026-12-07",
       "created": "2026-09-14 10:20:19",
       "warehouse": [
@@ -8317,7 +8770,7 @@
               "qty": 4
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260810-FPA26407301XL",
@@ -8336,7 +8789,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260810-FPA26407302L",
@@ -8355,7 +8808,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260810-FPA26407302S",
@@ -8374,7 +8827,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260810-FPA26407302XL",
@@ -8393,7 +8846,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260810-FPA26407334XL",
@@ -8412,7 +8865,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260810-FPA26407392L",
@@ -8431,7 +8884,7 @@
               "qty": 9
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260810-FPA26407392M",
@@ -8450,7 +8903,7 @@
               "qty": 6
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260810-FPA26407392S",
@@ -8469,7 +8922,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260810-FPA26407392XL",
@@ -8488,7 +8941,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -8500,7 +8953,9 @@
       "salesperson": "敬健浩",
       "io_date": "2026-11-11",
       "created": "2026-09-28 14:01:22",
-      "warehouse": [],
+      "warehouse": [
+        "广州市捷展贸易有限公司"
+      ],
       "age_days": 77,
       "total_qty": 1243,
       "total_lock": 0,
@@ -8513,9 +8968,16 @@
           "avail_qty": 95,
           "order_lock": 0,
           "io_date": "2026-11-11",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 95
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 95
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260825-72148L",
@@ -8525,9 +8987,16 @@
           "avail_qty": 250,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 250
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 250
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260825-72148M",
@@ -8537,9 +9006,16 @@
           "avail_qty": 411,
           "order_lock": 0,
           "io_date": "2026-11-11",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 411
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 411
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260825-72148S",
@@ -8549,9 +9025,16 @@
           "avail_qty": 235,
           "order_lock": 0,
           "io_date": "2026-11-11",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 235
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 235
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260825-72148XL",
@@ -8561,9 +9044,16 @@
           "avail_qty": 252,
           "order_lock": 0,
           "io_date": "2026-11-11",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 252
+          },
+          "bins": [
+            {
+              "bin": "BF-01-1",
+              "qty": 252
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -8572,7 +9062,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260928/9A3CA5EF70954F2CAD67B6011CED8D81.png?name=1e715a1d-ca16-4144-85cb-1658eb389cf4",
-      "salesperson": "捷展-阿浩",
+      "salesperson": "敬健浩",
       "io_date": "2026-11-11",
       "created": "2026-09-28 14:01:22",
       "warehouse": [
@@ -8599,7 +9089,7 @@
               "qty": 15
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260827-7129L",
@@ -8618,7 +9108,7 @@
               "qty": 48
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260827-7129M",
@@ -8637,7 +9127,7 @@
               "qty": 75
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260827-7129S",
@@ -8656,7 +9146,7 @@
               "qty": 39
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260827-7129XL",
@@ -8675,7 +9165,7 @@
               "qty": 46
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -8684,7 +9174,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20260930/C46BFDD5C6C64CDB94C73B5A4726D5CB.png?name=5b787cf6-d542-4b68-9bac-20a38357e76f",
-      "salesperson": "捷展-阿浩",
+      "salesperson": "敬健浩",
       "io_date": "2026-11-10",
       "created": "2026-09-30 15:58:10",
       "warehouse": [
@@ -8711,7 +9201,7 @@
               "qty": 17
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260828-7015L",
@@ -8730,7 +9220,7 @@
               "qty": 30
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260828-7015M",
@@ -8749,7 +9239,7 @@
               "qty": 77
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260828-7015S",
@@ -8768,7 +9258,7 @@
               "qty": 43
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT260828-7015XL",
@@ -8787,7 +9277,7 @@
               "qty": 32
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -8796,7 +9286,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261012/FCD7D87B04CB406F9B26AFA599567F11.png?name=0955d322-7364-4cf8-b1bc-eb420eef4cbf",
-      "salesperson": "",
+      "salesperson": "邓正瑶",
       "io_date": "2026-11-12",
       "created": "2026-10-12 14:42:04",
       "warehouse": [
@@ -8823,7 +9313,7 @@
               "qty": 44
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT261010-9102M",
@@ -8842,7 +9332,7 @@
               "qty": 46
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT261010-9102S",
@@ -8861,7 +9351,7 @@
               "qty": 66
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT261010-9102XL",
@@ -8880,7 +9370,7 @@
               "qty": 15
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT261010-9102XS",
@@ -8899,7 +9389,7 @@
               "qty": 16
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT261010-9102XXL",
@@ -8918,7 +9408,7 @@
               "qty": 12
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWT261010-9102XXXL",
@@ -8937,7 +9427,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -8973,7 +9463,7 @@
               "qty": 6
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7304M",
@@ -8992,7 +9482,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7304S",
@@ -9011,7 +9501,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7304XL",
@@ -9030,7 +9520,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7305XL",
@@ -9049,7 +9539,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73102L",
@@ -9068,7 +9558,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73102M",
@@ -9087,7 +9577,7 @@
               "qty": 7
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73102S",
@@ -9106,7 +9596,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73102XL",
@@ -9125,7 +9615,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73193L",
@@ -9144,7 +9634,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73193M",
@@ -9163,7 +9653,7 @@
               "qty": 11
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73193S",
@@ -9182,7 +9672,7 @@
               "qty": 9
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73193XL",
@@ -9201,7 +9691,7 @@
               "qty": 10
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73239L",
@@ -9220,7 +9710,7 @@
               "qty": 6
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73239M",
@@ -9239,7 +9729,7 @@
               "qty": 7
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73239S",
@@ -9258,7 +9748,7 @@
               "qty": 10
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73239XL",
@@ -9277,7 +9767,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7338L",
@@ -9296,7 +9786,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7338M",
@@ -9315,7 +9805,7 @@
               "qty": 11
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7338S",
@@ -9334,7 +9824,7 @@
               "qty": 11
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7338XL",
@@ -9353,7 +9843,7 @@
               "qty": 7
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7344L",
@@ -9372,7 +9862,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7344M",
@@ -9391,7 +9881,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7344S",
@@ -9410,7 +9900,7 @@
               "qty": 4
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7344XL",
@@ -9429,7 +9919,7 @@
               "qty": 10
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73483L",
@@ -9448,7 +9938,7 @@
               "qty": 7
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73483M",
@@ -9467,7 +9957,7 @@
               "qty": 11
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73483S",
@@ -9486,7 +9976,7 @@
               "qty": 11
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73483XL",
@@ -9505,7 +9995,7 @@
               "qty": 7
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73637L",
@@ -9524,7 +10014,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-73637XL",
@@ -9543,7 +10033,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7376L",
@@ -9562,7 +10052,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7376M",
@@ -9581,7 +10071,7 @@
               "qty": 12
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7376S",
@@ -9600,7 +10090,7 @@
               "qty": 12
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7376XL",
@@ -9619,7 +10109,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7386L",
@@ -9638,7 +10128,7 @@
               "qty": 6
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7386M",
@@ -9657,7 +10147,7 @@
               "qty": 9
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7386S",
@@ -9676,7 +10166,7 @@
               "qty": 6
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7386XL",
@@ -9695,7 +10185,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -9731,7 +10221,7 @@
               "qty": 6
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7404M",
@@ -9750,7 +10240,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7404S",
@@ -9769,7 +10259,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7404XL",
@@ -9788,7 +10278,7 @@
               "qty": 6
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7405L",
@@ -9807,7 +10297,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7405M",
@@ -9826,7 +10316,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7405S",
@@ -9845,7 +10335,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7405XL",
@@ -9864,7 +10354,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-74184L",
@@ -9883,7 +10373,7 @@
               "qty": 10
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-74184M",
@@ -9902,7 +10392,7 @@
               "qty": 15
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-74184S",
@@ -9921,7 +10411,7 @@
               "qty": 10
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-74184XL",
@@ -9940,7 +10430,7 @@
               "qty": 9
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-74193S",
@@ -9959,7 +10449,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-74193XL",
@@ -9978,7 +10468,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7422L",
@@ -9997,7 +10487,7 @@
               "qty": 7
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7422M",
@@ -10016,7 +10506,7 @@
               "qty": 12
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7422S",
@@ -10035,7 +10525,7 @@
               "qty": 10
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-7422XL",
@@ -10054,7 +10544,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-74239L",
@@ -10073,7 +10563,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-74239M",
@@ -10092,7 +10582,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-74239S",
@@ -10111,7 +10601,7 @@
               "qty": 4
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-74239XL",
@@ -10130,7 +10620,7 @@
               "qty": 4
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-74347L",
@@ -10149,7 +10639,7 @@
               "qty": 15
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-74347M",
@@ -10168,7 +10658,7 @@
               "qty": 20
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-74347S",
@@ -10187,7 +10677,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY240913-74347XL",
@@ -10206,7 +10696,7 @@
               "qty": 4
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -10242,7 +10732,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "DZWY250928-7645XL",
@@ -10261,7 +10751,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -10297,7 +10787,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -10306,7 +10796,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261116/72B26F5E909441D5A632E6E3774C71C8.png?name=cb0485ba-c73a-4a76-a1a5-719d49663b15",
-      "salesperson": "",
+      "salesperson": "罗伟仪",
       "io_date": "2026-12-05",
       "created": "2026-11-16 11:48:25",
       "warehouse": [
@@ -10333,7 +10823,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -10369,7 +10859,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "F04224XL",
@@ -10388,7 +10878,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "F043415XL",
@@ -10407,7 +10897,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -10434,7 +10924,7 @@
           "io_date": "",
           "wh_detail": {},
           "bins": [],
-          "warehouse_detail_updated_at": null
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -10443,10 +10933,12 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261201/5D449715368644D1BBFF44AE9C4CF826.png?name=daef64ef-8550-4787-8dd9-5a6b1cf6ddca",
-      "salesperson": "",
+      "salesperson": "梁铭恩",
       "io_date": "",
       "created": "2026-12-01 16:41:02",
-      "warehouse": [],
+      "warehouse": [
+        "广州市捷展贸易有限公司"
+      ],
       "age_days": 13,
       "total_qty": 60,
       "total_lock": 0,
@@ -10459,9 +10951,16 @@
           "avail_qty": 15,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 15
+          },
+          "bins": [
+            {
+              "bin": "W-08-1",
+              "qty": 15
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "PODCT261031-ME102M",
@@ -10471,9 +10970,16 @@
           "avail_qty": 25,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 25
+          },
+          "bins": [
+            {
+              "bin": "W-08-1",
+              "qty": 25
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "PODCT261031-ME102S",
@@ -10483,9 +10989,16 @@
           "avail_qty": 20,
           "order_lock": 0,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 20
+          },
+          "bins": [
+            {
+              "bin": "W-08-1",
+              "qty": 20
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -10494,7 +11007,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261112/2BCDC8FA49C94792A0FA1481DFCD6249.png?name=e157bf3c-2c5a-478f-adda-cc8d12fae7d7",
-      "salesperson": "",
+      "salesperson": "罗伟仪",
       "io_date": "2026-11-21",
       "created": "2026-11-12 12:32:54",
       "warehouse": [
@@ -10521,7 +11034,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -10557,7 +11070,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "PODCX260413-43FF484M",
@@ -10576,7 +11089,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "PODCX260413-43FF484XL",
@@ -10595,7 +11108,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -10631,7 +11144,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -10667,7 +11180,7 @@
               "qty": 45
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -10676,7 +11189,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261028/18313D0895F04ABF8D020EF1A90BBBE5.png?name=215d2171-626d-47b3-8e6b-2cf6fccb711c",
-      "salesperson": "",
+      "salesperson": "刘晓霞",
       "io_date": "2026-11-19",
       "created": "2026-10-28 16:58:23",
       "warehouse": [
@@ -10703,7 +11216,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "PODTX261016-1601L",
@@ -10722,7 +11235,7 @@
               "qty": 28
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "PODTX261016-1601M",
@@ -10741,7 +11254,7 @@
               "qty": 49
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "PODTX261016-1601S",
@@ -10760,7 +11273,7 @@
               "qty": 38
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "PODTX261016-1601XL",
@@ -10779,7 +11292,7 @@
               "qty": 10
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -10815,7 +11328,7 @@
               "qty": 5
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -10824,7 +11337,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261105/914F1C746B464E2BBF7DD8DACF61B83F.png?name=9ed86d73-c462-462a-902b-de0c213d397c",
-      "salesperson": "",
+      "salesperson": "邓正瑶",
       "io_date": "2026-11-23",
       "created": "2026-11-05 17:54:26",
       "warehouse": [
@@ -10851,7 +11364,7 @@
               "qty": 31
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "PODWT261012-0102M",
@@ -10870,7 +11383,7 @@
               "qty": 44
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "PODWT261012-0102S",
@@ -10889,7 +11402,7 @@
               "qty": 8
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "PODWT261012-0102XL",
@@ -10899,9 +11412,16 @@
           "avail_qty": 0,
           "order_lock": 25,
           "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": null
+          "wh_detail": {
+            "广州市捷展贸易有限公司": 25
+          },
+          "bins": [
+            {
+              "bin": "W-06-2",
+              "qty": 25
+            }
+          ],
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "PODWT261012-0102XXL",
@@ -10920,7 +11440,7 @@
               "qty": 7
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "PODWT261012-0102XXXL",
@@ -10939,7 +11459,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -10948,7 +11468,7 @@
       "name": "定制",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261008/AFE999FE3399469081A607E1F10819A4.png?name=1c6e749a-5443-43f4-bee2-05228086e633",
-      "salesperson": "没有人知道",
+      "salesperson": "罗伟仪",
       "io_date": "2026-11-06",
       "created": "2026-10-08 18:41:52",
       "warehouse": [
@@ -10975,7 +11495,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "PODWY260923-Y02656XL（供2XL）",
@@ -10994,7 +11514,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "PODWY260923-Y02753XL（供2XL）",
@@ -11013,7 +11533,7 @@
               "qty": 3
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "PODWY260923-Y02756L（供XL）",
@@ -11032,7 +11552,7 @@
               "qty": 1
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "PODWY260923-Y02756XL（供2XL）",
@@ -11051,7 +11571,7 @@
               "qty": 2
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     },
@@ -11060,7 +11580,7 @@
       "name": "牛仔长裤",
       "labels": null,
       "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261126/E816DC2D593E41E2B4C622965DAB9861.png?name=ff210dfb-4337-462a-8c23-7c6d5c78fcc0",
-      "salesperson": "",
+      "salesperson": "梁贵金",
       "io_date": "2026-12-10",
       "created": "2026-11-26 15:59:36",
       "warehouse": [
@@ -11083,15 +11603,11 @@
           },
           "bins": [
             {
-              "bin": "",
-              "qty": 1
-            },
-            {
               "bin": "W-05-2",
               "qty": 77
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "WM13741W2605M",
@@ -11110,7 +11626,7 @@
               "qty": 91
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "WM13741W2605S",
@@ -11129,7 +11645,7 @@
               "qty": 90
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         },
         {
           "sku_id": "WM13741W2605XL",
@@ -11148,7 +11664,7 @@
               "qty": 88
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-11 01:44:35"
+          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
     }
