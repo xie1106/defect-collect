@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-15 12:50:00",
-  "total_styles": 111,
-  "total_skus": 523,
-  "total_qty": 11648,
-  "total_lock": 5658,
+  "updated_at": "2026-12-15 13:06:08",
+  "total_styles": 109,
+  "total_skus": 518,
+  "total_qty": 11302,
+  "total_lock": 5657,
   "warehouses": [
     {
       "wms_co_id": 10188262,
@@ -72,7 +72,12 @@
     "salesperson_source": "飞鸽订单 creator.profile.name",
     "warehouse_detail_note": "聚水潭仓位库存API实时核对；仅展示有实际仓位数量的记录",
     "warehouse_detail_previous_updated_at": "2026-12-11 01:44:35",
-    "warehouse_detail_updated_at": "2026-12-15 12:50:00"
+    "warehouse_detail_updated_at": "2026-12-15 12:50:00",
+    "excluded_noncustom_styles": [
+      "WM13741W26",
+      "F7600"
+    ],
+    "exclusion_reason": "用户确认非定制商品，优先于聚水潭类目资料"
   },
   "styles": [
     {
@@ -10902,33 +10907,6 @@
       ]
     },
     {
-      "i_id": "F7600",
-      "name": "套装",
-      "labels": null,
-      "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261214/8A3C8B7610FA4930BCD7BDFE2EB26A0A.png?name=F7600.png",
-      "salesperson": "",
-      "io_date": "",
-      "created": "2026-12-14 14:31:44",
-      "warehouse": [],
-      "age_days": 0,
-      "total_qty": 0,
-      "total_lock": 1,
-      "skus": [
-        {
-          "sku_id": "F76002L",
-          "color": "黑色",
-          "size": "L",
-          "qty": 0,
-          "avail_qty": -1,
-          "order_lock": 1,
-          "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
-        }
-      ]
-    },
-    {
       "i_id": "PODCT261031-ME1",
       "name": "定制",
       "labels": null,
@@ -11569,99 +11547,6 @@
             {
               "bin": "W-07-1",
               "qty": 2
-            }
-          ],
-          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
-        }
-      ]
-    },
-    {
-      "i_id": "WM13741W26",
-      "name": "牛仔长裤",
-      "labels": null,
-      "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261126/E816DC2D593E41E2B4C622965DAB9861.png?name=ff210dfb-4337-462a-8c23-7c6d5c78fcc0",
-      "salesperson": "梁贵金",
-      "io_date": "2026-12-10",
-      "created": "2026-11-26 15:59:36",
-      "warehouse": [
-        "广州市捷展贸易有限公司"
-      ],
-      "age_days": 18,
-      "total_qty": 346,
-      "total_lock": 0,
-      "skus": [
-        {
-          "sku_id": "WM13741W2605L",
-          "color": "灰色",
-          "size": "L",
-          "qty": 77,
-          "avail_qty": 77,
-          "order_lock": 0,
-          "io_date": "2026-12-10",
-          "wh_detail": {
-            "广州市捷展贸易有限公司": 77
-          },
-          "bins": [
-            {
-              "bin": "W-05-2",
-              "qty": 77
-            }
-          ],
-          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
-        },
-        {
-          "sku_id": "WM13741W2605M",
-          "color": "灰色",
-          "size": "M",
-          "qty": 91,
-          "avail_qty": 91,
-          "order_lock": 0,
-          "io_date": "2026-12-10",
-          "wh_detail": {
-            "广州市捷展贸易有限公司": 91
-          },
-          "bins": [
-            {
-              "bin": "W-05-2",
-              "qty": 91
-            }
-          ],
-          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
-        },
-        {
-          "sku_id": "WM13741W2605S",
-          "color": "灰色",
-          "size": "S",
-          "qty": 90,
-          "avail_qty": 90,
-          "order_lock": 0,
-          "io_date": "2026-12-10",
-          "wh_detail": {
-            "广州市捷展贸易有限公司": 90
-          },
-          "bins": [
-            {
-              "bin": "W-05-2",
-              "qty": 90
-            }
-          ],
-          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
-        },
-        {
-          "sku_id": "WM13741W2605XL",
-          "color": "灰色",
-          "size": "XL",
-          "qty": 88,
-          "avail_qty": 88,
-          "order_lock": 0,
-          "io_date": "2026-12-10",
-          "wh_detail": {
-            "广州市捷展贸易有限公司": 88
-          },
-          "bins": [
-            {
-              "bin": "W-05-2",
-              "qty": 88
             }
           ],
           "warehouse_detail_updated_at": "2026-12-15 12:50:00"
