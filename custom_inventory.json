@@ -1,7 +1,7 @@
 {
   "updated_at": "2026-12-15 13:06:08",
-  "total_styles": 109,
-  "total_skus": 518,
+  "total_styles": 107,
+  "total_skus": 508,
   "total_qty": 11302,
   "total_lock": 5657,
   "warehouses": [
@@ -77,7 +77,9 @@
       "WM13741W26",
       "F7600"
     ],
-    "exclusion_reason": "用户确认非定制商品，优先于聚水潭类目资料"
+    "exclusion_reason": "用户确认非定制商品，优先于聚水潭类目资料",
+    "empty_inventory_rule": "移除实际库存和订单占用均为零的SKU及空款式；零库存但有订单占用的SKU保留",
+    "empty_inventory_checked_at": "2026-12-15 14:07:18"
   },
   "styles": [
     {
@@ -8405,156 +8407,6 @@
               "qty": 22
             }
           ],
-          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
-        }
-      ]
-    },
-    {
-      "i_id": "DZTX261021-73",
-      "name": "定制",
-      "labels": null,
-      "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261110/10F927A78B4D49D1B17039570AF66392.png?name=d485b8de-bd76-4b7d-8c61-52355bf4dabd",
-      "salesperson": "罗伟仪",
-      "io_date": "",
-      "created": "2026-11-10 18:37:58",
-      "warehouse": [],
-      "age_days": 34,
-      "total_qty": 0,
-      "total_lock": 0,
-      "skus": [
-        {
-          "sku_id": "DZTX261021-73142L",
-          "color": "米白",
-          "size": "L",
-          "qty": 0,
-          "avail_qty": 0,
-          "order_lock": 0,
-          "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
-        },
-        {
-          "sku_id": "DZTX261021-73142M",
-          "color": "米白",
-          "size": "M",
-          "qty": 0,
-          "avail_qty": 0,
-          "order_lock": 0,
-          "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
-        },
-        {
-          "sku_id": "DZTX261021-73142S",
-          "color": "米白",
-          "size": "S",
-          "qty": 0,
-          "avail_qty": 0,
-          "order_lock": 0,
-          "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
-        },
-        {
-          "sku_id": "DZTX261021-73142XL",
-          "color": "米白",
-          "size": "XL",
-          "qty": 0,
-          "avail_qty": 0,
-          "order_lock": 0,
-          "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
-        },
-        {
-          "sku_id": "DZTX261021-73142XS",
-          "color": "米白",
-          "size": "XS",
-          "qty": 0,
-          "avail_qty": 0,
-          "order_lock": 0,
-          "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
-        }
-      ]
-    },
-    {
-      "i_id": "DZTX261021-74",
-      "name": "定制",
-      "labels": null,
-      "pic": "https://images-erp.sursung.com/prod/erp/Item/10188262/20261110/350E314B050B454989B06B62D9F0D525.png?name=2a69a0ff-1ebd-449a-8597-d3db2fc7b659",
-      "salesperson": "罗伟仪",
-      "io_date": "",
-      "created": "2026-11-10 18:37:58",
-      "warehouse": [],
-      "age_days": 34,
-      "total_qty": 0,
-      "total_lock": 0,
-      "skus": [
-        {
-          "sku_id": "DZTX261021-7422L",
-          "color": "蓝色",
-          "size": "L",
-          "qty": 0,
-          "avail_qty": 0,
-          "order_lock": 0,
-          "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
-        },
-        {
-          "sku_id": "DZTX261021-7422M",
-          "color": "蓝色",
-          "size": "M",
-          "qty": 0,
-          "avail_qty": 0,
-          "order_lock": 0,
-          "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
-        },
-        {
-          "sku_id": "DZTX261021-7422S",
-          "color": "蓝色",
-          "size": "S",
-          "qty": 0,
-          "avail_qty": 0,
-          "order_lock": 0,
-          "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
-        },
-        {
-          "sku_id": "DZTX261021-7422XL",
-          "color": "蓝色",
-          "size": "XL",
-          "qty": 0,
-          "avail_qty": 0,
-          "order_lock": 0,
-          "io_date": "",
-          "wh_detail": {},
-          "bins": [],
-          "warehouse_detail_updated_at": "2026-12-15 12:50:00"
-        },
-        {
-          "sku_id": "DZTX261021-7422XS",
-          "color": "蓝色",
-          "size": "XS",
-          "qty": 0,
-          "avail_qty": 0,
-          "order_lock": 0,
-          "io_date": "",
-          "wh_detail": {},
-          "bins": [],
           "warehouse_detail_updated_at": "2026-12-15 12:50:00"
         }
       ]
