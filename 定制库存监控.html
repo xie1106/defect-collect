@@ -7,7 +7,7 @@
 <style>
 * { margin:0; padding:0; box-sizing:border-box; }
 body { font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:#f5f7fa; color:#333; }
-.page-wrap { max-width:1060px; margin:0 auto; padding:0 12px; }
+.page-wrap { max-width:1320px; margin:0 auto; padding:0 12px; }
 .top-bar { background:#fff; padding:16px 20px 12px; border-bottom:1px solid #e5e7eb; position:sticky; top:0; z-index:20; }
 .top-row { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px; }
 .top-row h1 { font-size:17px; font-weight:600; }
@@ -28,7 +28,7 @@ body { font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-seri
 .btn-sort.active { background:#eff6ff; border-color:#93c5fd; color:#1d4ed8; font-weight:600; }
 .updated { font-size:11px; color:#9ca3af; margin-top:6px; }
 /* TABLE */
-.th-row { display:grid; grid-template-columns:90px 1fr 100px 80px 72px 50px 64px 40px 88px 120px; padding:8px 20px; background:#f9fafb; position:sticky; top:100px; z-index:15;
+.th-row { display:grid; grid-template-columns:60px minmax(170px,1fr) 80px 72px 72px 50px 64px 40px 88px 120px 180px; padding:8px 20px; background:#f9fafb; position:sticky; top:100px; z-index:15;
 /* PLACEHOLDER_TH */
   font-size:12px; color:#374151; font-weight:700; border-bottom:1px solid #e5e7eb; letter-spacing:0.5px; }
 .th-row .sortable { cursor:pointer; user-select:none; display:flex; align-items:center; gap:2px; justify-content:center; }
@@ -36,7 +36,7 @@ body { font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-seri
 .th-row .sortable.active { color:#1d4ed8; font-weight:700; }
 .list { padding:0 0 80px; }
 .card { background:#fff; border-bottom:1px solid #f3f4f6; }
-.card-header { display:grid; grid-template-columns:90px 1fr 100px 80px 72px 50px 64px 40px 88px 120px; padding:12px 20px; align-items:center; cursor:pointer; user-select:none; font-size:13px; }
+.card-header { display:grid; grid-template-columns:60px minmax(170px,1fr) 80px 72px 72px 50px 64px 40px 88px 120px 180px; padding:12px 20px; align-items:center; cursor:pointer; user-select:none; font-size:13px; }
 .card-header:hover { background:#fafbfc; }
 .iid-cell { display:flex; align-items:center; gap:6px; overflow:hidden; }
 .iid { font-weight:600; font-size:13px; color:#1f2937; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; cursor:pointer; }
@@ -73,6 +73,12 @@ body { font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-seri
 .arrow { transition:transform 0.15s; font-size:10px; color:#9ca3af; }
 .arrow.open { transform:rotate(90deg); }
 .empty { text-align:center; padding:40px; color:#9ca3af; font-size:14px; }
+.th-row,.card-header { min-width:1136px; }
+.handling-cell { padding-left:10px; cursor:default; }
+.handling-cell textarea { width:100%;resize:vertical;min-height:44px;border:1px solid #d1d5db;border-radius:5px;padding:5px;font:12px inherit;user-select:text; }
+.handling-cell .btn { padding:2px 8px;margin-top:3px; }
+.handling-status { display:block;font-size:11px;color:#64748b;margin-top:3px;white-space:normal; }
+#handlingSync { cursor:pointer; color:#2563eb; }
 </style>
 </head>
 <body>
@@ -101,7 +107,7 @@ body { font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-seri
             <button class="btn btn-blue" onclick="exportCSV('sku')">📥 按SKU</button>
         </div>
     </div>
-    <div class="updated" id="updated"></div>
+    <div class="updated" id="updated"></div><div class="updated" id="handlingSync" role="button" tabindex="0">正在同步处理方式…</div>
 </div>
 <!-- PLACEHOLDER_TABLE -->
 <div class="th-row">
@@ -113,7 +119,7 @@ body { font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-seri
     <div class="cell-c">占有</div>
     <div class="cell-c">在库天数</div><div class="cell-c">SKU</div>
     <div class="sortable active" id="th-date" onclick="setSort('date')">最近入库 <span id="th-date-arrow">↑</span></div>
-    <div>仓库</div>
+    <div>仓库</div><div style="padding-left:10px">处理方式</div>
 </div>
 <div class="list" id="list"></div>
 <div class="toast-copy" id="copyToast">已复制</div>
@@ -261,7 +267,7 @@ function renderList() {
     let list = DATA.styles.filter(s => {
         if (!q) return true;
         if (q === '无销售员') return !s.salesperson;
-        return s.i_id.toLowerCase().includes(q) || (s.labels||'').toLowerCase().includes(q) || (s.salesperson||'').toLowerCase().includes(q) || s.skus.some(k => k.sku_id.toLowerCase().includes(q));
+        return s.i_id.toLowerCase().includes(q) || handlingValue(s.i_id).toLowerCase().includes(q) || (s.labels||'').toLowerCase().includes(q) || (s.salesperson||'').toLowerCase().includes(q) || s.skus.some(k => k.sku_id.toLowerCase().includes(q));
     });
     const af = document.getElementById('ageFilter').value;
     if (af) {
@@ -359,12 +365,13 @@ function buildCard(s) {
         <div class="cell-c">${ageDays >= 0 ? '<span class="badge '+ac+'">'+ageDays+'天</span>' : '<span style="color:#d1d5db">-</span>'}</div>
         <div class="cell-c">${s.skus.length}</div>
         <div style="color:#6b7280;font-size:12px">${dateStr}</div>
-        <div class="wh-cell">${whHtml}</div>
+        <div class="wh-cell">${whHtml}</div><div class="handling-cell"></div>
     </div>
     <div class="sku-panel" id="skus-${s.i_id}"><div class="sku-grid">
         <div class="sku-th">SKU编码</div><div class="sku-th">颜色</div><div class="sku-th">尺码</div><div class="sku-th">库存</div><div class="sku-th">占有</div><div class="sku-th">库位</div><div class="sku-th">入库时间</div><div class="sku-th">仓库</div>
         ${skuRows}
     </div></div>`;
+    mountHandlingCell(div.querySelector(".handling-cell"), s.i_id);
     // 懒加载图片
     const img = div.querySelector('img[data-src]');
     if (img) {
@@ -378,20 +385,20 @@ function exportCSV(mode) {
     if (!DATA) return;
     let csv = '\uFEFF';
     if (mode === 'style') {
-        csv += '图片,款号,标签,销售员,仓库,实际库存,占有,在库天数,SKU数,最近入库\n';
+        csv += '图片,款号,标签,销售员,仓库,实际库存,占有,在库天数,SKU数,最近入库,处理方式\n';
         for (const s of DATA.styles) {
             const whs = (Array.isArray(s.warehouse) ? s.warehouse : [s.warehouse]).filter(Boolean).join('+');
-            csv += `"${s.pic||''}","${s.i_id}","${s.labels||''}","${s.salesperson||''}","${whs}",${s.total_qty},${s.total_lock||0},${calcAgeDays(s)},${s.skus.length},${s.io_date||''}\n`;
+            csv += `"${s.pic||''}","${s.i_id}","${s.labels||''}","${s.salesperson||''}","${whs}",${s.total_qty},${s.total_lock||0},${calcAgeDays(s)},${s.skus.length},${s.io_date||''},${handlingCsv(handlingValue(s.i_id))}\n`;
         }
     } else {
-        csv += '图片,SKU编码,款号,标签,颜色,尺码,实际库存,占有,库位,仓库,入库时间\n';
+        csv += '图片,SKU编码,款号,标签,颜色,尺码,实际库存,占有,库位,仓库,入库时间,处理方式\n';
         for (const s of DATA.styles) {
             const whs = (Array.isArray(s.warehouse) ? s.warehouse : [s.warehouse]).filter(Boolean);
             for (const k of s.skus) {
                 const whd = k.wh_detail || {};
                 const whStr = Object.keys(whd).length ? Object.entries(whd).map(([n,q])=>`${n}:${q}`).join('+') : (k.warehouse||whs[0]||'');
                 const binStr = (k.bins&&k.bins.length) ? k.bins.map(b=>b.bin+(b.qty!==k.qty?'×'+b.qty:'')).join('/') : '';
-                csv += `"${s.pic||''}","${k.sku_id}","${s.i_id}","${s.labels||''}","${k.color}","${k.size}",${k.qty},${k.order_lock||0},"${binStr}","${whStr}",${k.io_date||''}\n`;
+                csv += `"${s.pic||''}","${k.sku_id}","${s.i_id}","${s.labels||''}","${k.color}","${k.size}",${k.qty},${k.order_lock||0},"${binStr}","${whStr}",${k.io_date||''},${handlingCsv(handlingValue(s.i_id))}\n`;
             }
         }
     }
@@ -401,6 +408,116 @@ function exportCSV(mode) {
     a.click();
 }
 
+// Independent append-only handling records; inventory refresh never writes here.
+const HANDLING_CONFIG = {"url":"https://tlnlzbnwxkorquhpwmca.supabase.co","key":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InRsbmx6Ym53eGtvcnF1aHB3bWNhIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODg4MzU2MjksImV4cCI6MjEwNDQxMTYyOX0.jmekmRo7FCwuRPS9qhy34U1LCKmNgs1PAE0xXzTAKvI"};
+const handlingLatest = new Map(), handlingDrafts = new Map(), handlingSeen = new Set();
+let handlingPending = null, handlingReady = false;
+async function handlingRequest(path, options = {}) {
+    const r = await fetch(HANDLING_CONFIG.url + '/storage/v1/' + path, {
+        ...options, cache:'no-store', signal:AbortSignal.timeout(25000),
+        headers:{apikey:HANDLING_CONFIG.key, Authorization:'Bearer '+HANDLING_CONFIG.key, ...options.headers}
+    });
+    if (!r.ok) throw new Error('同步服务 '+r.status);
+    return r.json();
+}
+function handlingValue(id) { return handlingLatest.get(id)?.text || ''; }
+function handlingRevision(id) { return handlingLatest.get(id)?.revision || ''; }
+function refreshHandling() {
+    if (handlingPending) return handlingPending;
+    handlingPending = (async () => {
+        let offset=0, files=[];
+        for (;;) {
+            const batch=await handlingRequest('object/list/defect-photos', {
+                method:'POST',headers:{'Content-Type':'application/json'},
+                body:JSON.stringify({prefix:'custom-inventory-handling/v1',limit:100,offset,sortBy:{column:'created_at',order:'asc'}})
+            });
+            files.push(...batch.filter(f=>f.id && f.name.endsWith('.json')));
+            if(batch.length<100) break;
+            offset+=batch.length;
+        }
+        // Apply in server commit order, independent of a device's clock.
+        files.sort((a,b)=>(a.created_at+'|'+a.name).localeCompare(b.created_at+'|'+b.name));
+        for(const file of files) {
+            if(handlingSeen.has(file.name)) continue;
+            const doc=await handlingRequest('object/defect-photos/custom-inventory-handling/v1/'+encodeURIComponent(file.name));
+            if(doc.version!==1 || !Array.isArray(doc.updates)) throw Error('处理方式记录格式异常');
+            const revision=file.created_at+'|'+file.name;
+            for(const u of doc.updates) {
+                if(typeof u.style!=='string'||typeof u.text!=='string'||u.text.length>2000) continue;
+                if(revision>handlingRevision(u.style)) handlingLatest.set(u.style,{text:u.text,revision});
+            }
+            handlingSeen.add(file.name);
+        }
+        handlingReady=true;
+        document.getElementById('handlingSync').textContent='处理方式已同步 · 每30秒刷新';
+        updateHandlingCells();
+    })().catch(e=>{
+        document.getElementById('handlingSync').textContent='处理方式同步失败，请点击重试';
+        throw e;
+    }).finally(()=>{handlingPending=null;});
+    return handlingPending;
+}
+function updateHandlingCells() {
+    document.querySelectorAll('.handling-cell').forEach(cell=>{
+        const id=cell.dataset.style, draft=handlingDrafts.get(id);
+        const input=cell.querySelector('textarea'), status=cell.querySelector('.handling-status'), button=cell.querySelector('button');
+        if(document.activeElement!==input) input.value=draft?draft.text:handlingValue(id);
+        status.textContent=draft?.status || (handlingReady?'已同步':'等待同步');
+        button.disabled=!!draft?.saving || !handlingReady;
+        button.textContent=draft?.conflict?'覆盖保存':'保存';
+        input.title=draft?.conflict?'其他设备已修改为：'+handlingValue(id):'填写后点击保存，同步到其他设备';
+    });
+}
+function mountHandlingCell(cell,id) {
+    cell.dataset.style=id;
+    cell.addEventListener('click',e=>e.stopPropagation());
+    cell.addEventListener('keydown',e=>e.stopPropagation());
+    const input=document.createElement('textarea');
+    input.maxLength=2000; input.rows=2; input.placeholder='填写处理方式'; input.setAttribute('aria-label',id+' 处理方式');
+    input.value=handlingDrafts.get(id)?.text ?? handlingValue(id);
+    input.addEventListener('input',()=>{
+        const old=handlingDrafts.get(id);
+        handlingDrafts.set(id,{text:input.value,base:old?.base??handlingRevision(id),status:'未保存'});
+        updateHandlingCells();
+    });
+    const button=document.createElement('button'); button.className='btn';button.textContent='保存';
+    button.addEventListener('click',()=>saveHandling(id));
+    const status=document.createElement('span');status.className='handling-status';status.setAttribute('aria-live','polite');
+    cell.append(input,button,status);
+    updateHandlingCells();
+}
+async function saveHandling(id) {
+    const draft=handlingDrafts.get(id);
+    if(!draft || draft.saving) return;
+    draft.saving=true;draft.status='保存中…';updateHandlingCells();
+    try {
+        await refreshHandling();
+        if(draft.base!==handlingRevision(id) && !draft.operation) {
+            draft.base=handlingRevision(id);draft.conflict=true;
+            draft.status='其他设备已修改，请核对后覆盖保存'; return;
+        }
+        // Retry the same immutable object after an uncertain network response.
+        draft.operation ||= {name:crypto.randomUUID()+'.json',body:JSON.stringify({version:1,updates:[{style:id,text:draft.text}]})};
+        const path='object/defect-photos/custom-inventory-handling/v1/'+draft.operation.name;
+        try { await handlingRequest(path,{method:'POST',headers:{'Content-Type':'application/json','cache-control':'0'},body:draft.operation.body}); }
+        catch(error) { const stored=await handlingRequest(path).catch(()=>null); if(JSON.stringify(stored)!==draft.operation.body) throw error; }
+        const stored=await handlingRequest(path);
+        if(JSON.stringify(stored)!==draft.operation.body) throw Error('保存校验失败');
+        await refreshHandling();
+        // Preserve text typed while this save was in flight.
+        if(handlingDrafts.get(id)===draft) handlingDrafts.delete(id);
+    } catch(e) {draft.status='保存失败，点击保存重试';}
+    finally {draft.saving=false;updateHandlingCells();}
+}
+window.addEventListener('focus',()=>refreshHandling().catch(()=>{}));
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshHandling().catch(()=>{});});
+window.addEventListener('beforeunload',e=>{if(handlingDrafts.size){e.preventDefault();e.returnValue='';}});
+setInterval(()=>{if(!document.hidden)refreshHandling().catch(()=>{});},30000);
+refreshHandling().catch(()=>{});
+
+function handlingCsv(value){return '"'+(/^[=+@\-\t\r]/.test(value)?"'":"")+value.replaceAll('"','""')+'"';}
+document.getElementById('handlingSync').addEventListener('click',()=>refreshHandling().catch(()=>{}));
+document.getElementById('handlingSync').addEventListener('keydown',e=>{if(e.key==='Enter')refreshHandling().catch(()=>{});});
 loadData();
 // 动态设置表头sticky top
 function fixThTop() {
