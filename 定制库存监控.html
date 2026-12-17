@@ -150,9 +150,9 @@ async function loadData() {
 
 function ageClass(d) { return d <= 30 ? 'age-green' : d <= 90 ? 'age-yellow' : d <= 180 ? 'age-orange' : d <= 365 ? 'age-red' : 'age-darkred'; }
 function calcAgeDays(s) {
-    const d = s.io_date || s.created;
+    const d = s.io_date;
     if (!d) return -1;
-    const ts = new Date(d.replace(/-/g,'/')).getTime();
+    const ts = new Date(d.replace(' ','T') + '+08:00').getTime();
     if (isNaN(ts)) return -1;
     return Math.floor((Date.now() - ts) / 86400000);
 }
@@ -280,8 +280,8 @@ function renderList() {
         list.sort((a, b) => sortDir === 'desc' ? b.total_qty - a.total_qty : a.total_qty - b.total_qty);
     } else if (sortField === 'date') {
         list.sort((a, b) => {
-            const da = a.io_date || a.created || '';
-            const db = b.io_date || b.created || '';
+            const da = a.io_date || '';
+            const db = b.io_date || '';
             return sortDir === 'desc' ? db.localeCompare(da) : da.localeCompare(db);
         });
     }
@@ -334,7 +334,7 @@ function buildCard(s) {
     const whHtml = whAggKeys.length
         ? whAggKeys.map(wn => whLabel(wn) + `<span style="font-size:11px;color:#6b7280;margin-left:1px">${whAgg[wn]}</span>`).join(' ')
         : (whs.length ? whs.map(whLabel).join('') : '-');
-    const dateStr = s.io_date || s.created || '';
+    const dateStr = s.io_date || '未查到入库记录';
     const picHtml = s.pic ? `<img class="thumb" data-src="${s.pic}" referrerpolicy="no-referrer" onclick="previewImg(event,'${s.pic}')" onerror="this.style.display='none'">` : '';
     const labelHtml = s.labels ? s.labels.split(',').map(l => `<span class="label-tag" onclick="filterByLabel('${l.trim()}',event)" style="cursor:pointer" title="点击筛选该标签">${l.trim()}</span>`).join('') : '<span style="color:#d1d5db">-</span>';
     const lockTotal = s.skus.reduce((a,k) => a + (k.order_lock||0), 0);
@@ -347,7 +347,7 @@ function buildCard(s) {
         const whHtmlSku = whKeys.length > 0
             ? whKeys.map(wn => whLabel(wn) + `<span style="font-size:11px;color:#6b7280;margin-left:2px">${whd[wn]}</span>`).join(' ')
             : ((k.warehouse || whs[0]||'') ? whLabel(k.warehouse || whs[0]||'') : '-');
-        skuRows += `<div class="sku-td copyable" onclick="copyText('${k.sku_id}',event)" title="点击复制">${k.sku_id}</div><div class="sku-td">${k.color}</div><div class="sku-td">${k.size}</div><div class="sku-td"><b>${k.qty}</b></div><div class="sku-td" style="color:#92400e">${k.order_lock||'-'}</div><div class="sku-td"><div class="bin-cell">${(k.bins&&k.bins.length)?k.bins.map(b=>'<span class="bin-tag">'+b.bin+(b.qty!==k.qty?' ×'+b.qty:'')+'</span>').join(''):'<span style="color:#d1d5db">-</span>'}</div></div><div class="sku-td" style="color:#9ca3af">${k.io_date||dateStr}</div><div class="sku-td">${whHtmlSku}</div>`;
+        skuRows += `<div class="sku-td copyable" onclick="copyText('${k.sku_id}',event)" title="点击复制">${k.sku_id}</div><div class="sku-td">${k.color}</div><div class="sku-td">${k.size}</div><div class="sku-td"><b>${k.qty}</b></div><div class="sku-td" style="color:#92400e">${k.order_lock||'-'}</div><div class="sku-td"><div class="bin-cell">${(k.bins&&k.bins.length)?k.bins.map(b=>'<span class="bin-tag">'+b.bin+(b.qty!==k.qty?' ×'+b.qty:'')+'</span>').join(''):'<span style="color:#d1d5db">-</span>'}</div></div><div class="sku-td" style="color:#9ca3af">${k.io_date||'未查到入库记录'}</div><div class="sku-td">${whHtmlSku}</div>`;
     }
     div.innerHTML = `<div class="card-header" onclick="toggleSku('${s.i_id}')">
         <div>${picHtml}</div>
@@ -381,7 +381,7 @@ function exportCSV(mode) {
         csv += '图片,款号,标签,销售员,仓库,实际库存,占有,在库天数,SKU数,最近入库\n';
         for (const s of DATA.styles) {
             const whs = (Array.isArray(s.warehouse) ? s.warehouse : [s.warehouse]).filter(Boolean).join('+');
-            csv += `"${s.pic||''}","${s.i_id}","${s.labels||''}","${s.salesperson||''}","${whs}",${s.total_qty},${s.total_lock||0},${calcAgeDays(s)},${s.skus.length},${s.io_date||s.created||''}\n`;
+            csv += `"${s.pic||''}","${s.i_id}","${s.labels||''}","${s.salesperson||''}","${whs}",${s.total_qty},${s.total_lock||0},${calcAgeDays(s)},${s.skus.length},${s.io_date||''}\n`;
         }
     } else {
         csv += '图片,SKU编码,款号,标签,颜色,尺码,实际库存,占有,库位,仓库,入库时间\n';
@@ -391,7 +391,7 @@ function exportCSV(mode) {
                 const whd = k.wh_detail || {};
                 const whStr = Object.keys(whd).length ? Object.entries(whd).map(([n,q])=>`${n}:${q}`).join('+') : (k.warehouse||whs[0]||'');
                 const binStr = (k.bins&&k.bins.length) ? k.bins.map(b=>b.bin+(b.qty!==k.qty?'×'+b.qty:'')).join('/') : '';
-                csv += `"${s.pic||''}","${k.sku_id}","${s.i_id}","${s.labels||''}","${k.color}","${k.size}",${k.qty},${k.order_lock||0},"${binStr}","${whStr}",${k.io_date||s.io_date||''}\n`;
+                csv += `"${s.pic||''}","${k.sku_id}","${s.i_id}","${s.labels||''}","${k.color}","${k.size}",${k.qty},${k.order_lock||0},"${binStr}","${whStr}",${k.io_date||''}\n`;
             }
         }
     }
